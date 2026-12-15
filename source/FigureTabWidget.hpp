@@ -4,14 +4,14 @@
 
 #include "PortalTag.hpp"
 
-class QSpinBox;
-class QComboBox;
 class QCheckBox;
+class QComboBox;
+class QFormLayout;
 class QLabel;
 class QListWidget;
-class QFormLayout;
-class QPushButton;
 class QPlainTextEdit;
+class QPushButton;
+class QSpinBox;
 
 class FigureTabWidget : public QWidget
 {

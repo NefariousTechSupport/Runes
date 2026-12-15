@@ -9,21 +9,21 @@
 
 #include "FigureTabWidget.hpp"
 
-#include <QPushButton>
-#include <QFormLayout>
-#include <QSpinBox>
+#include <QAction>
 #include <QCheckBox>
+#include <QComboBox>
+#include <QFileDialog>
+#include <QFormLayout>
 #include <QLabel>
 #include <QListWidget>
-#include <QMenuBar>
 #include <QMenu>
-#include <QPlainTextEdit>
-#include <QAction>
-#include <QFileDialog>
-#include <QComboBox>
-#include <QTextEdit>
+#include <QMenuBar>
 #include <QMessageBox>
+#include <QPlainTextEdit>
+#include <QPushButton>
+#include <QSpinBox>
 #include <QStandardPaths>
+#include <QTextEdit>
 
 #include "kTfbSpyroTag_HatType.hpp"
 #include "kTfbSpyroTag_TrinketType.hpp"
