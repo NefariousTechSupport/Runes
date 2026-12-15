@@ -17,6 +17,7 @@
 #include <QListWidget>
 #include <QMenuBar>
 #include <QMenu>
+#include <QPlainTextEdit>
 #include <QAction>
 #include <QFileDialog>
 #include <QComboBox>
@@ -99,7 +100,46 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 	this->_lblToyName = new QLabel(this);
 	this->_lblToyName->setAlignment(Qt::AlignTop | Qt::AlignHCenter);
 	this->_lblToyName->setText("<h2>Loading... (0/64)</h2>");
-	root->addWidget(_lblToyName, 0, 0, 1, 3);
+	root->addWidget(_lblToyName, 0, 0, 1, 2);
+
+	this->_txtNickname = new QPlainTextEdit(this);
+	this->_txtNickname->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+	connect(this->_txtNickname, &QPlainTextEdit::textChanged, [this]()
+	{
+		QString plainText = this->_txtNickname->toPlainText();
+
+		if (this->_tag)
+		{
+			if (plainText.size() <= 15)
+			{
+				static constexpr size_t kOneChar          = sizeof(this->_tag->_nickname[0]);
+				static constexpr size_t kNicknameCapacity = sizeof(this->_tag->_nickname) - kOneChar;
+				static constexpr size_t kQChar            = sizeof(plainText[0]);
+				static_assert(kOneChar == kQChar);
+
+				memset(this->_tag->_nickname, 0x00, kNicknameCapacity);
+				memcpy(this->_tag->_nickname, plainText.constData(), std::min<size_t>(plainText.size() * sizeof(QChar), kNicknameCapacity));
+			}
+			else
+			{
+				plainText.resize(15);
+				this->_txtNickname->blockSignals(true);
+				this->_txtNickname->setPlainText(plainText);
+				QTextCursor cursor = this->_txtNickname->textCursor();
+				cursor.setPosition(15);
+				this->_txtNickname->setTextCursor(cursor);
+				this->_txtNickname->blockSignals(false);
+			}
+		}
+
+		const QMargins contentMargins = this->_txtNickname->contentsMargins();
+		const qreal documentMargin    = this->_txtNickname->document()->documentMargin();
+
+		QSize size = this->_txtNickname->fontMetrics().size(0, plainText);
+		this->_txtNickname->setFixedHeight(size.height() + contentMargins.top() + contentMargins.bottom() + documentMargin + documentMargin);
+	});
+	this->_txtNickname->setPlainText("");
+	root->addWidget(_txtNickname, 0, 2, 1, 2);
 
 	uint32_t basicRow = root->rowCount();
 
@@ -452,6 +492,8 @@ void FigureTabWidget::updateFields()
 			toyName = variant->_variantText.get() + " " + variant->_toyName.get();
 		}
 		this->_lblToyName->setText(tr(("<h2>" + toyName + "</h2>").c_str()));   //This is probably bad
+
+		this->_txtNickname->setPlainText(QString(this->_tag->_nickname));
 
 		// Update the time played
 

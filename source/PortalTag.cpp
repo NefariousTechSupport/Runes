@@ -436,6 +436,8 @@ void Runes::PortalTag::FillOutputFromStoredData()
 	//Set money
 	tagData->_coinCount = this->_coins;
 
+	memcpy(tagData->_nickname, &this->_nickname, 0x20);
+
 	//Set cumulative time
 	tagData->_cumulativeTime = this->_cumulativeTime;
 	//Set hero points

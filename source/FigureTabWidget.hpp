@@ -11,7 +11,7 @@ class QLabel;
 class QListWidget;
 class QFormLayout;
 class QPushButton;
-class QTextEdit;
+class QPlainTextEdit;
 
 class FigureTabWidget : public QWidget
 {
@@ -44,7 +44,7 @@ private:
 	QComboBox* _cmbLevelNumber;
 	QComboBox* _cmbHat;
 	QComboBox* _cmbTrinket;
-	QTextEdit* _txtNickname;
+	QPlainTextEdit* _txtNickname;
 
 	QLabel* _lblToyName;
 	QLabel* _lblTimePlayed;
