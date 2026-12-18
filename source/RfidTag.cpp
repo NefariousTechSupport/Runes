@@ -267,7 +267,7 @@ void Runes::RfidTag::PortalCancelBlockRequest(uint8_t blockId)
 //=============================================================================
 // PortalBlocksFilled: Returns the number of blocks read
 //=============================================================================
-uint8_t Runes::RfidTag::PortalBlocksFilled()
+int8_t Runes::RfidTag::PortalBlocksFilled()
 {
 	return _blocksRead;
 }
@@ -276,7 +276,7 @@ uint8_t Runes::RfidTag::PortalBlocksFilled()
 //=============================================================================
 // PortalBlocksFilled: Returns the number of blocks read
 //=============================================================================
-uint8_t Runes::RfidTag::PortalBlocksRequested()
+int8_t Runes::RfidTag::PortalBlocksRequested()
 {
 	return _blocksRequested;
 }

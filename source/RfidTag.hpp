@@ -42,8 +42,8 @@ namespace Runes
 			void PortalFillBlock(void* src);
 			void PortalMarkBlockRequested(uint8_t blockId);
 			void PortalCancelBlockRequest(uint8_t blockId);
-			uint8_t PortalBlocksFilled();
-			uint8_t PortalBlocksRequested();
+			int8_t PortalBlocksFilled();
+			int8_t PortalBlocksRequested();
 			uint32_t PortalTimeSinceQuery();
 
 			bool fromFigure() const;
