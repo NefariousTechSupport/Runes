@@ -48,7 +48,7 @@ std::array<const char*, 56> heroicsNames =
 	"The Sky is Falling (Pop Fizz)",
 	"Nort's Winter Classic (Jet Vac)",
 	"Break the Fakes! (Eye Brawl)",
-	"Baking with Batterson (Shroom Boom)",
+	"Baking with Batterson (Shroomboom)",
 	"Blobber's Folly (Bouncer)",
 	"Unused Heroic 40",
 	"Unused Heroic 41",
