@@ -60,7 +60,7 @@ std::array<const char*, 56> heroicsNames =
 	"Give a Hoot (Crusher)",
 	"Zombie Dance Party (Cynder)",
 	"Shepherd's Pie (Zook)",
-	"Watermelon's Eleven",
+	"Watermelon's Eleven (Hot Head)",
 	"A Real Goat-Getter (Hot Dog)",
 	"Wooly Bullies (Ninjini)",
 	"The Great Pancake Slalom (Chill)",
