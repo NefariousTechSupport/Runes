@@ -734,7 +734,7 @@ bool Runes::PortalTag::isCore()
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_Character_2014 && this->_toyType <= kTfbSpyroTag_ToyType_Character_2014_MAX)
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2015 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2015_MAX)
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2016 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2016_MAX)
-	    || (this->_toyType >= kTfbSpyroTag_ToyType_LEGENDARY      && this->_toyType <= kTfbSpyroTag_ToyType_PET_MAX)
+	    || (this->_toyType >= kTfbSpyroTag_ToyType_LEGENDARY      && this->_toyType <= kTfbSpyroTag_ToyType_LEGENDARY_MAX)
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_PET            && this->_toyType <= kTfbSpyroTag_ToyType_PET_MAX)
 	    || (this->_toyType == 98)                                         // Test Titan
 	    || (this->_toyType == kTfbSpyroTag_ToyType_Character_DebugMinion) // Debug Minion
