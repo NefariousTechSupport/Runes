@@ -296,7 +296,7 @@ namespace Runes
 			void FillQuestsSwapForce();
 			void FillQuestsGiants();
 			void getQuestsGiantsElementalBits(uint8_t* bits);
-			uint8_t DecodeUpgradeEnum(Upgrade upgrade) const;
+			int8_t DecodeUpgradeEnum(Upgrade upgrade) const;
 	};
 }
 

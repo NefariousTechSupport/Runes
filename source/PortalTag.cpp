@@ -13,6 +13,7 @@
 #include "RunesDebug.hpp"
 
 #include <iostream>
+#include <array>
 #include <cstring>
 #include "3rd_party/crc.h"
 
@@ -880,7 +881,11 @@ bool Runes::PortalTag::isVehicle() const
 //=============================================================================
 uint8_t Runes::PortalTag::GetUpgrade(Upgrade upgrade) const
 {
-	uint8_t bitIndex = DecodeUpgradeEnum(upgrade);
+	int8_t bitIndex = DecodeUpgradeEnum(upgrade);
+	if (bitIndex < 0)
+	{
+		return 0;
+	}
 	return (_upgrades >> bitIndex) & 1;
 }
 
@@ -895,7 +900,10 @@ void Runes::PortalTag::SetUpgrade(Upgrade upgrade, uint8_t value)
 	value = value & 1;
 
 	uint8_t bitIndex = DecodeUpgradeEnum(upgrade);
-	_upgrades = (_upgrades & ~(1 << bitIndex)) | (value << bitIndex);
+	if (bitIndex >= 0)
+	{
+		_upgrades = (_upgrades & ~(1 << bitIndex)) | (value << bitIndex);
+	}
 }
 
 
@@ -903,9 +911,9 @@ void Runes::PortalTag::SetUpgrade(Upgrade upgrade, uint8_t value)
 //=============================================================================
 // DecodeUpgradeEnum: Decodes the upgrade enum and gets the exact bit index for it
 //=============================================================================
-uint8_t Runes::PortalTag::DecodeUpgradeEnum(Upgrade upgrade) const
+int8_t Runes::PortalTag::DecodeUpgradeEnum(Upgrade upgrade) const
 {
-	uint8_t bitIndex = static_cast<uint8_t>(upgrade) & 0xF;
+	int8_t bitIndex = static_cast<int8_t>(upgrade) & 0xF;
 
 	if (upgrade & kUpgradeSpecificPath)
 	{
@@ -920,6 +928,36 @@ uint8_t Runes::PortalTag::DecodeUpgradeEnum(Upgrade upgrade) const
 		else
 		{
 			bitIndex += kUpgradeAltPathStart;
+		}
+	}
+
+	// Remap bit indices for swappers
+	if (isSwapForcePart())
+	{
+		static constexpr std::array<int8_t, 14> kSwapperIndices = {
+			0,  // kUpgradePathChoiceMade
+			1,  // kUpgradeSelectedPath
+			2,  // kUpgradeBase1
+			3,  // kUpgradeBase2
+			4,  // kUpgradeBase3
+			-1, // kUpgradeBase4
+			5,  // kUpgradeActivePathUpgrade1
+			6,  // kUpgradeActivePathUpgrade2
+			-1, // kUpgradeActivePathUpgrade3
+			7,  // kUpgradeSoulgem
+			-1, // kUpgradeWowpow
+			8,  // kUpgradeAltPathUpgrade1
+			9,  // kUpgradeAltPathUpgrade2
+			-1, // kUpgradeAltPathUpgrade3
+		};
+
+		if (bitIndex <= kSwapperIndices.size())
+		{
+			bitIndex = kSwapperIndices[bitIndex];
+		}
+		else
+		{
+			bitIndex = -1;
 		}
 	}
 

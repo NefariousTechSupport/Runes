@@ -753,7 +753,13 @@ void FigureTabWidget::updateFields()
 	_chkUG_P2U3->setCheckState(intToChecked(_tag->GetUpgrade(Runes::kUpgradePath2Upgrade3)));
 
 	_chkUG_Soulgem->setCheckState(intToChecked(_tag->GetUpgrade(Runes::kUpgradeSoulgem)));
-	 _chkUG_WowPow->setCheckState(intToChecked(_tag->GetUpgrade(Runes::kUpgradeWowPow)));
+	_chkUG_WowPow->setCheckState(intToChecked(_tag->GetUpgrade(Runes::kUpgradeWowPow)));
+
+	const bool isSwapForcePart = this->_tag->isSwapForcePart();
+	_subUpgrades->setRowVisible(3,  !isSwapForcePart); // Base 4
+	_subUpgrades->setRowVisible(7,  !isSwapForcePart); // Path 1 Upgrade 3
+	_subUpgrades->setRowVisible(10, !isSwapForcePart); // Path 2 Upgrade 3
+	_subUpgrades->setRowVisible(12, !isSwapForcePart); // Wow Pow
 
 	// Update heroic challenges
 
