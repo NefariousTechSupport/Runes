@@ -269,6 +269,7 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 		this->_tag->SetUpgrade(Runes::kUpgradeBase2,              true);
 		this->_tag->SetUpgrade(Runes::kUpgradeBase3,              true);
 		this->_tag->SetUpgrade(Runes::kUpgradeBase4,              true);
+		this->_tag->SetUpgrade(Runes::kUpgradePathChoiceMade,     true);
 		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade1, true);
 		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade2, true);
 		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade3, true);
@@ -342,6 +343,7 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 		this->_tag->SetUpgrade(Runes::kUpgradeBase2,              true);
 		this->_tag->SetUpgrade(Runes::kUpgradeBase3,              true);
 		this->_tag->SetUpgrade(Runes::kUpgradeBase4,              true);
+		this->_tag->SetUpgrade(Runes::kUpgradePathChoiceMade,     true);
 		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade1, true);
 		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade2, true);
 		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade3, true);
