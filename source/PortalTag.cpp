@@ -787,9 +787,10 @@ ESkylandersGame Runes::PortalTag::getToyYear() const
 	      || (this->_toyType >= kTfbSpyroTag_ToyType_EXPANSION_2014    && this->_toyType <= kTfbSpyroTag_ToyType_EXPANSION_2014_MAX)
 	      || (this->_toyType >= kTfbSpyroTag_ToyType_ITEM_2014         && this->_toyType <= kTfbSpyroTag_ToyType_ITEM_2014_MAX)
 	      || (this->_toyType >= kTfbSpyroTag_ToyType_PET               && this->_toyType <= kTfbSpyroTag_ToyType_PET_MAX)
-		  || this->_toyType == 9990 // DEBUG Core
-		  || this->_toyType == 9991 // DEBUG Giant
-		  || this->_toyType == 9992 // Debug Ranger
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_TRAP_2014         && this->_toyType <= kTfbSpyroTag_ToyType_TRAP_2014_MAX)
+	      || this->_toyType == 9990 // DEBUG Core
+	      || this->_toyType == 9991 // DEBUG Giant
+	      || this->_toyType == 9992 // Debug Ranger
 	)
 	{
 		return eSG_TrapTeam2014;
