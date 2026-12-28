@@ -279,6 +279,9 @@ namespace Runes
 			void DebugSaveTagData();
 			bool isCore() const;
 			ESkylandersGame getToyYear() const;
+			bool isSwapForceTop() const;
+			bool isSwapForceBottom() const;
+			bool isSwapForcePart() const;
 			bool isTrap() const;
 			bool isVehicle() const;
 			uint8_t GetUpgrade(Upgrade upgrade) const;

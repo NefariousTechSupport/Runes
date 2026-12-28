@@ -820,6 +820,40 @@ ESkylandersGame Runes::PortalTag::getToyYear() const
 
 
 //=============================================================================
+// isSwapForceTop: Determines whether this skylander is a top swapper half
+//=============================================================================
+bool Runes::PortalTag::isSwapForceTop() const
+{
+	return (this->_toyType >= kTfbSpyroTag_ToyType_Shapeshifter_BODY && this->_toyType <= kTfbSpyroTag_ToyType_Shapeshifter_BODY_MAX)
+	    || (this->_toyType == kTfbSpyroTag_ToyType_Shapeshifter_Body_Template) // Template Top
+	;
+}
+
+
+
+//=============================================================================
+// isSwapForceBottom: Determines whether this skylander is a bottom swapper half
+//=============================================================================
+bool Runes::PortalTag::isSwapForceBottom() const
+{
+	return (this->_toyType >= kTfbSpyroTag_ToyType_Shapeshifter_LEGS && this->_toyType <= kTfbSpyroTag_ToyType_Shapeshifter_LEGS_MAX)
+	    || (this->_toyType == kTfbSpyroTag_ToyType_Shapeshifter_Legs_Template) // Template Bottom
+	;
+}
+
+
+
+//=============================================================================
+// isSwapForcePart: Determines whether this skylander is a swapper half
+//=============================================================================
+bool Runes::PortalTag::isSwapForcePart() const
+{
+	return isSwapForceTop() || isSwapForceBottom();
+}
+
+
+
+//=============================================================================
 // isTrap: Determines whether this skylander is a trap or not
 //=============================================================================
 bool Runes::PortalTag::isTrap() const
