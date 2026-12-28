@@ -353,28 +353,39 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 		this->_tag->SetUpgrade(Runes::kUpgradeSoulgem,            true);
 		this->_tag->SetUpgrade(Runes::kUpgradeWowPow,             true);
 
-		this->_tag->_giantsQuests[0] = 0xFFFF;
-		this->_tag->_giantsQuests[1] = 0xFFFF;
-		this->_tag->_giantsQuests[2] = 0xFFFF;
-		this->_tag->_giantsQuests[3] = 0xFFFF;
-		this->_tag->_giantsQuests[4] = 0xFFFF;
-		this->_tag->_giantsQuests[5] = 0xFFFF;
-		this->_tag->_giantsQuests[6] = 0xFFFF;
-		this->_tag->_giantsQuests[7] = 0xFFFF;
-		this->_tag->_giantsQuests[8] = 0xFFFF;
-
-		this->_tag->_swapforceQuests[0] = 0xFFFF;
-		this->_tag->_swapforceQuests[1] = 0xFFFF;
-		this->_tag->_swapforceQuests[2] = 0xFFFF;
-		this->_tag->_swapforceQuests[3] = 0xFFFF;
-		this->_tag->_swapforceQuests[4] = 0xFFFF;
-		this->_tag->_swapforceQuests[5] = 0xFFFF;
-		this->_tag->_swapforceQuests[6] = 0xFFFF;
-		this->_tag->_swapforceQuests[7] = 0xFFFF;
-		this->_tag->_swapforceQuests[8] = 0xFFFF;
-
-		this->_tag->_accoladeRanks[0] = 3;
-		this->_tag->_accoladeRanks[1] = 3;
+		memset(this->_tag->_giantsQuests,    0x00, sizeof(this->_tag->_giantsQuests));
+		memset(this->_tag->_swapforceQuests, 0x00, sizeof(this->_tag->_swapforceQuests));
+		memset(this->_tag->_accoladeRanks,   0x00, sizeof(this->_tag->_accoladeRanks));
+		switch (this->_tag->getToyYear())
+		{
+		case eSG_Spyro2011:
+		case eSG_Giants2012:
+			this->_tag->_giantsQuests[0] = 0xFFFF;
+			this->_tag->_giantsQuests[1] = 0xFFFF;
+			this->_tag->_giantsQuests[2] = 0xFFFF;
+			this->_tag->_giantsQuests[3] = 0xFFFF;
+			this->_tag->_giantsQuests[4] = 0xFFFF;
+			this->_tag->_giantsQuests[5] = 0xFFFF;
+			this->_tag->_giantsQuests[6] = 0xFFFF;
+			this->_tag->_giantsQuests[7] = 0xFFFF;
+			this->_tag->_giantsQuests[8] = 0xFFFF;
+			this->_tag->_accoladeRanks[0] = 3;
+			[[fallthrough]];
+		case eSG_Shapeshifters2013:
+			this->_tag->_swapforceQuests[0] = 0xFFFF;
+			this->_tag->_swapforceQuests[1] = 0xFFFF;
+			this->_tag->_swapforceQuests[2] = 0xFFFF;
+			this->_tag->_swapforceQuests[3] = 0xFFFF;
+			this->_tag->_swapforceQuests[4] = 0xFFFF;
+			this->_tag->_swapforceQuests[5] = 0xFFFF;
+			this->_tag->_swapforceQuests[6] = 0xFFFF;
+			this->_tag->_swapforceQuests[7] = 0xFFFF;
+			this->_tag->_swapforceQuests[8] = 0xFFFF;
+			this->_tag->_accoladeRanks[1] = 3;
+			break;
+		default:
+			break;
+		}
 
 		updateFields();
 	});
