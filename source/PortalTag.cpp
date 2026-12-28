@@ -470,7 +470,10 @@ void Runes::PortalTag::FillOutputFromStoredData()
 
 	// Upgrades
 	this->_tagData._flags1_low = (this->_tagData._flags1_low & ~0x3FF) | (this->_upgrades & 0x3FF);
-	this->_tagData._flags2 = (this->_tagData._flags2 & ~0xF) | ((this->_upgrades >> 10) & 0xF);
+	this->_tagData._flags2 = (this->_tagData._flags2 & ~0x063F)
+	                       | (std::max<uint16_t>(this->_accoladeRanks[0], 0x3u) << 4)
+	                       | (std::max<uint16_t>(this->_accoladeRanks[1], 0x3u) << 9)
+	                       | ((this->_upgrades >> 10) & 0xF);
 
 	this->FillQuestsGiants();
 	this->FillQuestsSwapForce();

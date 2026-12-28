@@ -298,6 +298,9 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 		this->_tag->_swapforceQuests[7] = 0xFFFF;
 		this->_tag->_swapforceQuests[8] = 0xFFFF;
 
+		this->_tag->_accoladeRanks[0] = 3;
+		this->_tag->_accoladeRanks[1] = 3;
+
 		updateFields();
 	});
 	root->addWidget(this->_btnMax, basicRow + 0, 3);
@@ -367,6 +370,9 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 		this->_tag->_swapforceQuests[6] = 0xFFFF;
 		this->_tag->_swapforceQuests[7] = 0xFFFF;
 		this->_tag->_swapforceQuests[8] = 0xFFFF;
+
+		this->_tag->_accoladeRanks[0] = 3;
+		this->_tag->_accoladeRanks[1] = 3;
 
 		updateFields();
 	});
