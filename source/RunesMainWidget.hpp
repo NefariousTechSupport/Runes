@@ -26,6 +26,8 @@ private Q_SLOTS:
 	void PumpDriver();
 
 private:
+	void FoundNewUpdate(const QString& releaseTag);
+
 	QTabWidget* _tabs;
 	std::array<FigureTabWidget*, 16> _realFigures;
 	QVBoxLayout* _root;

@@ -7,6 +7,7 @@
 #include <QFileDialog>
 #include <QMessageBox>
 #include <QApplication>
+#include <QDesktopServices>
 #include <QTimer>
 
 #include "Hardware/PortalDriver.hpp"
@@ -15,6 +16,7 @@
 #include "PortalDebuggerWidget.hpp"
 #include "PortalAlgos.hpp"
 #include "RunesDebug.hpp"
+#include "RunesUpdateChecker.hpp"
 
 RunesMainWidget::RunesMainWidget(QWidget* parent)
 : QWidget(parent)
@@ -203,6 +205,8 @@ RunesMainWidget::RunesMainWidget(QWidget* parent)
 	QTimer* driverTimer = new QTimer(this);
 	connect(driverTimer, SIGNAL(timeout()), this, SLOT(PumpDriver()));
 	driverTimer->start(50);
+
+	Runes::UpdateChecker::checkForUpdate(this, std::bind(&RunesMainWidget::FoundNewUpdate, this, std::placeholders::_1));
 }
 
 RunesMainWidget::~RunesMainWidget()
@@ -227,4 +231,20 @@ RunesMainWidget::~RunesMainWidget()
 void RunesMainWidget::PumpDriver()
 {
 	_driver->Pump();
+}
+
+void RunesMainWidget::FoundNewUpdate(const QString& releaseTag)
+{
+	QMessageBox::StandardButton button = QMessageBox::information(
+		this,
+		tr("New Update Available"),
+		tr("Runes %1 is available, would you like to go to the download page for it?").arg(releaseTag),
+		QMessageBox::StandardButton::Yes,
+		QMessageBox::StandardButton::No
+	);
+
+	if (button == QMessageBox::StandardButton::Yes)
+	{
+		QDesktopServices::openUrl(QUrl(tr("https://github.com/" RUNES_GITHUB_OWNER "/" RUNES_GITHUB_REPO "/releases/%1").arg(releaseTag)));
+	}
 }

@@ -2,12 +2,12 @@ cmake_minimum_required(VERSION 3.16)
 
 include(FetchContent)
 
-project(Runes VERSION 1.0.0 LANGUAGES CXX)
+project(Runes VERSION 2.0.3 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Core Widgets)
+find_package(Qt6 REQUIRED COMPONENTS Core Network Widgets)
 
 include (${CMAKE_CURRENT_SOURCE_DIR}/cmake/FindFmtLib.cmake)
 include (${CMAKE_CURRENT_SOURCE_DIR}/cmake/FindHidApi.cmake)
@@ -63,6 +63,8 @@ qt_add_executable(Runes
 	source/RunesDebug.hpp
 	source/RunesMainWidget.cpp
 	source/RunesMainWidget.hpp
+	source/RunesUpdateChecker.hpp
+	source/RunesUpdateChecker.cpp
 	source/toydata.cpp
 	source/toydata.hpp
 )
@@ -114,9 +116,14 @@ target_include_directories(Runes PRIVATE
 	${LIBUSB_INCLUDE_DIR}
 )
 
+target_compile_definitions(Runes PUBLIC
+	-DRUNES_RELEASE_TAG="v${CMAKE_PROJECT_VERSION}"
+)
+
 # Link libraries
 target_link_libraries(Runes PRIVATE
 	Qt6::Core
+	Qt6::Network
 	Qt6::Widgets
 	yaml-cpp::yaml-cpp
 	fmt::fmt
