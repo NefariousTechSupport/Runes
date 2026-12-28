@@ -277,10 +277,10 @@ namespace Runes
 			void DecodeSubtype(ESkylandersGame* esg, bool* fullAltDeco, bool* reposeFlag, bool* lightcore, kTfbSpyroTag_DecoID* decoId);
 			void DebugPrintHeader();
 			void DebugSaveTagData();
-			bool isCore();
-			ESkylandersGame getToyYear();
-			bool isTrap();
-			bool isVehicle();
+			bool isCore() const;
+			ESkylandersGame getToyYear() const;
+			bool isTrap() const;
+			bool isVehicle() const;
 			uint8_t GetUpgrade(Upgrade upgrade) const;
 			void SetUpgrade(Upgrade upgrade, uint8_t value);
 			bool GetHeroic(uint8_t heroic) const;

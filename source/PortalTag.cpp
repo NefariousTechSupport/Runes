@@ -726,7 +726,7 @@ void Runes::PortalTagData::setHat(kTfbSpyroTag_HatType hat)
 //=============================================================================
 // isCore: Determines whether this skylander is a core or not
 //=============================================================================
-bool Runes::PortalTag::isCore()
+bool Runes::PortalTag::isCore() const
 {
 	return (this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2011 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2011_MAX)
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_Character_2012 && this->_toyType <= kTfbSpyroTag_ToyType_Character_2012_MAX)
@@ -751,7 +751,7 @@ bool Runes::PortalTag::isCore()
 //=============================================================================
 // getToyYear: Gets the toy year for this toy
 //=============================================================================
-ESkylandersGame Runes::PortalTag::getToyYear()
+ESkylandersGame Runes::PortalTag::getToyYear() const
 {
 	if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2011 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2011_MAX)
 	 || (this->_toyType >= kTfbSpyroTag_ToyType_ITEM_2011 && this->_toyType <= kTfbSpyroTag_ToyType_ITEM_2011_MAX)
@@ -821,7 +821,7 @@ ESkylandersGame Runes::PortalTag::getToyYear()
 //=============================================================================
 // isTrap: Determines whether this skylander is a trap or not
 //=============================================================================
-bool Runes::PortalTag::isTrap()
+bool Runes::PortalTag::isTrap() const
 {
 	return this->_toyType >= kTfbSpyroTag_ToyType_TRAP_2014 && this->_toyType <= kTfbSpyroTag_ToyType_TRAP_2014_MAX;
 }
@@ -831,7 +831,7 @@ bool Runes::PortalTag::isTrap()
 //=============================================================================
 // isVehicle: Determines whether this skylander is a vehicle or not
 //=============================================================================
-bool Runes::PortalTag::isVehicle()
+bool Runes::PortalTag::isVehicle() const
 {
 	return (this->_toyType >= kTfbSpyroTag_ToyType_VEHICLE_2015 && this->_toyType <= kTfbSpyroTag_ToyType_VEHICLE_2015_MAX)
 		|| this->_toyType == kTfbSpyroTag_ToyType_Vehicle_Template || this->_toyType == kTfbSpyroTag_ToyType_Vehicle_TemplateLand
