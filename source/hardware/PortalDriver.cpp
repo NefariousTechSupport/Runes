@@ -246,7 +246,7 @@ bool PortalDriver::QueueWrite(int index)
 
 	bool success = false;
 
-	if (tag.isCore())
+	if (tag.isCore() || tag.isSwapForcePart())
 	{
 		uint8_t active0 = tag._area0regionIndex ? 0x24 : 0x08;
 		uint8_t active1 = tag._area1regionIndex ? 0x2D : 0x11;
