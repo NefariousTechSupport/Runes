@@ -746,6 +746,76 @@ bool Runes::PortalTag::isCore()
 
 
 //=============================================================================
+// getToyYear: Gets the toy year for this toy
+//=============================================================================
+ESkylandersGame Runes::PortalTag::getToyYear()
+{
+	if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2011 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2011_MAX)
+	 || (this->_toyType >= kTfbSpyroTag_ToyType_ITEM_2011 && this->_toyType <= kTfbSpyroTag_ToyType_ITEM_2011_MAX)
+	 || (this->_toyType >= kTfbSpyroTag_ToyType_LEGENDARY && this->_toyType <= kTfbSpyroTag_ToyType_LEGENDARY_MAX)
+	 || (this->_toyType >= kTfbSpyroTag_ToyType_EXPANSION && this->_toyType <= kTfbSpyroTag_ToyType_EXPANSION_MAX)
+	 || this->_toyType == kTfbSpyroTag_ToyType_Pet_Terrafin
+	 || this->_toyType == kTfbSpyroTag_ToyType_Pet_GillGrunt
+	 || this->_toyType == kTfbSpyroTag_ToyType_Pet_TriggerHappy
+	 || this->_toyType == kTfbSpyroTag_ToyType_Pet_StealthElf
+	 || this->_toyType == kTfbSpyroTag_ToyType_Character_DebugMinion
+	 )
+	{
+		return eSG_Spyro2011;
+	}
+	else if ((this->_toyType >= kTfbSpyroTag_ToyType_Character_2012 && this->_toyType <= kTfbSpyroTag_ToyType_Character_2012_MAX)
+	      || this->_toyType == 98) // TestTitan
+	{
+		return eSG_Giants2012;
+	}
+	else if ((this->_toyType >= kTfbSpyroTag_ToyType_Character_2013    && this->_toyType <= kTfbSpyroTag_ToyType_Character_2013_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_Shapeshifter_BODY && this->_toyType <= kTfbSpyroTag_ToyType_Shapeshifter_BODY_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_Shapeshifter_LEGS && this->_toyType <= kTfbSpyroTag_ToyType_Shapeshifter_LEGS_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_EXPANSION_2013    && this->_toyType <= kTfbSpyroTag_ToyType_EXPANSION_2013_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_ITEM_2013         && this->_toyType <= kTfbSpyroTag_ToyType_ITEM_2013_MAX)
+	      || this->_toyType == kTfbSpyroTag_ToyType_Shapeshifter_Body_Template
+	      || this->_toyType == kTfbSpyroTag_ToyType_Shapeshifter_Legs_Template
+		  || this->_toyType == kTfbSpyroTag_ToyType_Character_Template
+	)
+	{
+		return eSG_Shapeshifters2013;
+	}
+	else if ((this->_toyType >= kTfbSpyroTag_ToyType_Character_2014    && this->_toyType <= kTfbSpyroTag_ToyType_Character_2014_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_EXPANSION_2014    && this->_toyType <= kTfbSpyroTag_ToyType_EXPANSION_2014_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_ITEM_2014         && this->_toyType <= kTfbSpyroTag_ToyType_ITEM_2014_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_PET               && this->_toyType <= kTfbSpyroTag_ToyType_PET_MAX)
+		  || this->_toyType == 9990 // DEBUG Core
+		  || this->_toyType == 9991 // DEBUG Giant
+		  || this->_toyType == 9992 // Debug Ranger
+	)
+	{
+		return eSG_TrapTeam2014;
+	}
+	else if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2015    && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2015_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_VEHICLE_2015      && this->_toyType <= kTfbSpyroTag_ToyType_VEHICLE_2015_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_RACING_PACK_2015  && this->_toyType <= kTfbSpyroTag_ToyType_RACING_PACK_2015_MAX)
+		  || this->_toyType == kTfbSpyroTag_ToyType_Character_NightFall_Error
+		  || this->_toyType == kTfbSpyroTag_ToyType_Vehicle_Template
+		  || this->_toyType == kTfbSpyroTag_ToyType_Vehicle_TemplateLand
+		  || this->_toyType == kTfbSpyroTag_ToyType_Vehicle_TemplateAir
+		  || this->_toyType == kTfbSpyroTag_ToyType_Vehicle_TemplateSea
+	)
+	{
+		return eSG_Superchargers2015;
+	}
+	else if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2016    && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2016_MAX)
+	)
+	{
+		// Incomplete
+		return eSG_Skylanders2016;
+	}
+
+	return eSG_Invalid;
+}
+
+
+
+//=============================================================================
 // isTrap: Determines whether this skylander is a trap or not
 //=============================================================================
 bool Runes::PortalTag::isTrap()

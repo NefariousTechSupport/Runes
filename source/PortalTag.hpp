@@ -278,6 +278,7 @@ namespace Runes
 			void DebugPrintHeader();
 			void DebugSaveTagData();
 			bool isCore();
+			ESkylandersGame getToyYear();
 			bool isTrap();
 			bool isVehicle();
 			uint8_t GetUpgrade(Upgrade upgrade) const;

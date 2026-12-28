@@ -96,4 +96,5 @@ private:
 
 	QListWidget* _lstHeroics;
 	QPushButton* _btnMax;
+	QPushButton* _btnSpeedrunMax;
 };

@@ -260,7 +260,7 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 	connect(this->_btnMax, &QPushButton::clicked, [this]()
 	{
 		this->_tag->_exp        = kExperienceLevel20;
-		this->_tag->_heroics    = 0xFFFFFFFFFFFFFFFF;
+		this->_tag->_heroics    = 0xFFFFFFFFFFFF;
 		this->_tag->_heroPoints = 0xFFFF;
 		this->_tag->_coins      = 0xFFFF;
 
@@ -301,6 +301,76 @@ FigureTabWidget::FigureTabWidget(QWidget* parent)
 		updateFields();
 	});
 	root->addWidget(this->_btnMax, basicRow + 0, 3);
+
+	this->_btnSpeedrunMax = new QPushButton("Legal Max", this);
+	connect(this->_btnSpeedrunMax, &QPushButton::clicked, [this]()
+	{
+		this->_tag->_exp        = kExperienceLevel20;
+
+		this->_tag->_heroics = 0;
+		switch (this->_tag->getToyYear())
+		{
+			case eSG_Spyro2011:
+				if (this->_tag->_toyType < kTfbSpyroTag_ToyType_PET || this->_tag->_toyType > kTfbSpyroTag_ToyType_PET_MAX)
+				{
+					// Excludes 
+					// - 6 unused heroics
+					this->_tag->_heroics = 0xFFC0FFFFFFFFFF;
+				}
+				break;
+			case eSG_Giants2012:
+				// Excludes 
+				// - Stop, Sheep Thieves!
+				// - Pod Gauntlet
+				// - Spell Punked!
+				// - You've Stolen my Hearts!
+				// - Operation: Sheep Freedom
+				// - 6 unused heroics
+				this->_tag->_heroics    = 0xFFC0FFF5BFEF7F;
+				break;
+			default:
+				break;
+		}
+		this->_tag->_heroPoints = 999;
+		this->_tag->_coins      = 0xFFFF;
+
+		// Set all upgrades
+		this->_tag->SetUpgrade(Runes::kUpgradeBase1,              true);
+		this->_tag->SetUpgrade(Runes::kUpgradeBase2,              true);
+		this->_tag->SetUpgrade(Runes::kUpgradeBase3,              true);
+		this->_tag->SetUpgrade(Runes::kUpgradeBase4,              true);
+		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade1, true);
+		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade2, true);
+		this->_tag->SetUpgrade(Runes::kUpgradeActivePathUpgrade3, true);
+		this->_tag->SetUpgrade(Runes::kUpgradeAltPathUpgrade1,    true);
+		this->_tag->SetUpgrade(Runes::kUpgradeAltPathUpgrade2,    true);
+		this->_tag->SetUpgrade(Runes::kUpgradeAltPathUpgrade3,    true);
+		this->_tag->SetUpgrade(Runes::kUpgradeSoulgem,            true);
+		this->_tag->SetUpgrade(Runes::kUpgradeWowPow,             true);
+
+		this->_tag->_giantsQuests[0] = 0xFFFF;
+		this->_tag->_giantsQuests[1] = 0xFFFF;
+		this->_tag->_giantsQuests[2] = 0xFFFF;
+		this->_tag->_giantsQuests[3] = 0xFFFF;
+		this->_tag->_giantsQuests[4] = 0xFFFF;
+		this->_tag->_giantsQuests[5] = 0xFFFF;
+		this->_tag->_giantsQuests[6] = 0xFFFF;
+		this->_tag->_giantsQuests[7] = 0xFFFF;
+		this->_tag->_giantsQuests[8] = 0xFFFF;
+
+		this->_tag->_swapforceQuests[0] = 0xFFFF;
+		this->_tag->_swapforceQuests[1] = 0xFFFF;
+		this->_tag->_swapforceQuests[2] = 0xFFFF;
+		this->_tag->_swapforceQuests[3] = 0xFFFF;
+		this->_tag->_swapforceQuests[4] = 0xFFFF;
+		this->_tag->_swapforceQuests[5] = 0xFFFF;
+		this->_tag->_swapforceQuests[6] = 0xFFFF;
+		this->_tag->_swapforceQuests[7] = 0xFFFF;
+		this->_tag->_swapforceQuests[8] = 0xFFFF;
+
+		updateFields();
+	});
+	root->addWidget(this->_btnSpeedrunMax, basicRow + 1, 3);
 
 	// Hardcoded cos cry
 	root->setColumnMinimumWidth(0, 224);
