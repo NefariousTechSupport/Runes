@@ -808,7 +808,13 @@ ESkylandersGame Runes::PortalTag::getToyYear() const
 	{
 		return eSG_Superchargers2015;
 	}
-	else if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2016    && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2016_MAX)
+	else if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2016 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2016_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_EXPANSION_2016 && this->_toyType <= kTfbSpyroTag_ToyType_EXPANSION_2016_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_2016           && this->_toyType <= kTfbSpyroTag_ToyType_2016_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_CYOS           && this->_toyType <= kTfbSpyroTag_ToyType_CYOS_MAX)
+	      || this->_toyType == kTfbSpyroTag_ToyType_Imaginite_Chest
+	      || this->_toyType == kTfbSpyroTag_ToyType_Imaginite_Chest_In_Game
+	      || this->_toyType == kTfbSpyroTag_ToyType_Imaginite_Chest_From_MTX
 	)
 	{
 		// Incomplete
