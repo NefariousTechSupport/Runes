@@ -42,6 +42,7 @@ enum kTfbSpyroTag_ToyType : int16_t
 	kTfbSpyroTag_ToyType_Character_GhostRoaster = 31,
 	kTfbSpyroTag_ToyType_Character_Cynder = 32,
 	kTfbSpyroTag_ToyType_CHARACTER_2011_MAX = 32,
+	kTfbSpyroTag_ToyType_Character_DebugTitan = 98,
 	kTfbSpyroTag_ToyType_Character_DebugMinion = 99,
 	kTfbSpyroTag_ToyType_Character_2012 = 100,
 	kTfbSpyroTag_ToyType_Character_JetVac = 100,
@@ -478,4 +479,7 @@ enum kTfbSpyroTag_ToyType : int16_t
 	kTfbSpyroTag_ToyType_CYOS_Class_Max = 4546,
 	kTfbSpyroTag_ToyType_Character_CrashBandicoot = 4547,
 	kTfbSpyroTag_ToyType_CHARACTER_2016_MAX = 4546,
+	kTfbSpyroTag_ToyType_Character_DEBUGCore = 9990,
+	kTfbSpyroTag_ToyType_Character_DEBUGGiant = 9991,
+	kTfbSpyroTag_ToyType_Character_DEBUGRanger = 9992,
 };
