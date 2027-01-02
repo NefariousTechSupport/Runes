@@ -737,13 +737,12 @@ bool Runes::PortalTag::isCore() const
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2016 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2016_MAX)
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_LEGENDARY      && this->_toyType <= kTfbSpyroTag_ToyType_LEGENDARY_MAX)
 	    || (this->_toyType >= kTfbSpyroTag_ToyType_PET            && this->_toyType <= kTfbSpyroTag_ToyType_PET_MAX)
-	    || (this->_toyType == 98)                                         // Test Titan
+	    || (this->_toyType == kTfbSpyroTag_ToyType_Character_DebugTitan)  // Test Titan
 	    || (this->_toyType == kTfbSpyroTag_ToyType_Character_DebugMinion) // Debug Minion
-	    || (this->_toyType == 699)                                        // Goldie
 	    || (this->_toyType == kTfbSpyroTag_ToyType_Character_Template)    // Template Legacy
-	    || (this->_toyType == 9990)                                       // Debug CORE
-	    || (this->_toyType == 9991)                                       // Debug GIANT
-	    || (this->_toyType == 9992)                                       // Debug RANGER
+	    || (this->_toyType == kTfbSpyroTag_ToyType_Character_DEBUGCore)   // Debug CORE
+	    || (this->_toyType == kTfbSpyroTag_ToyType_Character_DEBUGGiant)  // Debug GIANT
+	    || (this->_toyType == kTfbSpyroTag_ToyType_Character_DEBUGRanger) // Debug RANGER
 	;
 }
 
@@ -789,9 +788,9 @@ ESkylandersGame Runes::PortalTag::getToyYear() const
 	      || (this->_toyType >= kTfbSpyroTag_ToyType_ITEM_2014         && this->_toyType <= kTfbSpyroTag_ToyType_ITEM_2014_MAX)
 	      || (this->_toyType >= kTfbSpyroTag_ToyType_PET               && this->_toyType <= kTfbSpyroTag_ToyType_PET_MAX)
 	      || (this->_toyType >= kTfbSpyroTag_ToyType_TRAP_2014         && this->_toyType <= kTfbSpyroTag_ToyType_TRAP_2014_MAX)
-	      || this->_toyType == 9990 // DEBUG Core
-	      || this->_toyType == 9991 // DEBUG Giant
-	      || this->_toyType == 9992 // Debug Ranger
+	      || this->_toyType == kTfbSpyroTag_ToyType_Character_DEBUGCore   // DEBUG Core
+	      || this->_toyType == kTfbSpyroTag_ToyType_Character_DEBUGGiant  // DEBUG Giant
+	      || this->_toyType == kTfbSpyroTag_ToyType_Character_DEBUGRanger // Debug Ranger
 	)
 	{
 		return eSG_TrapTeam2014;
@@ -808,7 +807,13 @@ ESkylandersGame Runes::PortalTag::getToyYear() const
 	{
 		return eSG_Superchargers2015;
 	}
-	else if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2016    && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2016_MAX)
+	else if ((this->_toyType >= kTfbSpyroTag_ToyType_CHARACTER_2016 && this->_toyType <= kTfbSpyroTag_ToyType_CHARACTER_2016_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_EXPANSION_2016 && this->_toyType <= kTfbSpyroTag_ToyType_EXPANSION_2016_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_2016           && this->_toyType <= kTfbSpyroTag_ToyType_2016_MAX)
+	      || (this->_toyType >= kTfbSpyroTag_ToyType_CYOS           && this->_toyType <= kTfbSpyroTag_ToyType_CYOS_MAX)
+	      || this->_toyType == kTfbSpyroTag_ToyType_Imaginite_Chest
+	      || this->_toyType == kTfbSpyroTag_ToyType_Imaginite_Chest_In_Game
+	      || this->_toyType == kTfbSpyroTag_ToyType_Imaginite_Chest_From_MTX
 	)
 	{
 		// Incomplete

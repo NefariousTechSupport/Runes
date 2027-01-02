@@ -44,7 +44,9 @@ static void ParseVersion(const QString& version, uint32_t* major, uint32_t* mino
 
 void Runes::UpdateChecker::checkForUpdate(const QObject* context, std::function<void(const QString&)> newReleaseCallback)
 {
-	QNetworkAccessManager* manager = new QNetworkAccessManager();
+	// I know i'm leaking memory here, let's just not worry about it
+	static QNetworkAccessManager* manager = new QNetworkAccessManager();
+
 	QObject::connect(manager, &QNetworkAccessManager::finished, context, [=](QNetworkReply* reply)
 	{
 		if (reply->error())

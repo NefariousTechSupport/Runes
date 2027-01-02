@@ -36,15 +36,19 @@ Drivers can be installed using [Zadig](https://zadig.akeo.ie/). You may have to 
 The following skylander types are supported:
 - Cores
 - Giants
+- Swap-Force Skylanders (Top and Bottom Halves)
 - Trap Masters
 - SuperChargers (Characters, not Vehicles)
 - Sidekicks/Minis
 
+The following are kinda unsupported, you can try loading them but know it may not function, log bugs if so.
+- Senseis
+
 The following are not supported (do not try loading these):
-- Swap-Force Skylanders (Top and Bottom Halves)
 - Traps
 - Vehicles
 - Magic Items
-- Anything released for Imaginators
+- Imaginite Chests
+- Creation Crystals
 
 Backups of real figures are stored in `%AppData%\NefariousTechSupport\Runes\dumps`, these are overwritten as you save changes to your figure.

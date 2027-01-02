@@ -2347,7 +2347,7 @@ list:
         de: Dark Stealth Elf
         es: Dark Stealth Elf
         mx: Dark Stealth Elf
-        nl: Dark Stealth Elf!
+        nl: Dark Stealth Elf
         da: Dark Stealth Elf
         sv: Dark Stealth Elf
         fi: Dark Stealth Elf
@@ -4264,7 +4264,7 @@ list:
         pt: 
       toyName:
         en: Golden Dragonfire Cannon
-        fr: Golden Dragonfire Cannon
+        fr: Canon du dragon de feu doré
         it: Cannone Fuoco di drago dorato
         de: Goldene Drachenfeuer-Kanone
         es: Cañón Fuego de dragón dorado
@@ -4329,7 +4329,7 @@ list:
         en: Biter's Bane
         fr: Malédiction de la morsure
         it: Sventura mordente
-        de: Beißerfluch
+        de: Beisserfluch
         es: Dentellada maldita
         mx: Dentellada maldita
         nl: Bijtersvloek
@@ -4662,7 +4662,7 @@ list:
         da: Vandøkse
         sv: Vattenyxa
         fi: Vesikirves
-        no: Aqua-øks
+        no: Vannøks
         pt: Machado Aquático
     - decoId: 22
       yearCode: 3
@@ -4717,7 +4717,7 @@ list:
         en: Legendary Flood Flask
         fr: Flacon d'inondation légendaire
         it: Fiaschetta inondazione leggendaria
-        de: Legendärer Flutflasche
+        de: Legendäre Flutflasche
         es: Frasco anegado legendario
         mx: Frasco anegado legendario
         nl: Legendarische overstromingsflacon
@@ -4763,7 +4763,7 @@ list:
       toyName:
         en: Breezy Bird
         fr: Oiseau de brise
-        it: Uccello gelato
+        it: Volatile gelato
         de: Luftiger Vogel
         es: Pájaro de brisa
         mx: Pájaro de brisa
@@ -4795,7 +4795,7 @@ list:
         en: Drafty Decanter
         fr: Décanteur aérien
         it: Caraffa ventosa
-        de: Windstoß-Karaffe
+        de: Windstoss-Karaffe
         es: Decantador de corrientes
         mx: Decantador de corrientes
         nl: Windkaraf
@@ -5151,7 +5151,7 @@ list:
       toyName:
         en: Legendary Spirit Sphere
         fr: Sphère d'esprit légendaire
-        it: Sfera dello spirito Legendary
+        it: SFERA DELLO SPIRITO LEGGENDARIA
         de: Legendäre Geisterkugel
         es: Esfera de espíritu legendaria
         mx: Esfera de espíritu legendaria
@@ -5182,7 +5182,7 @@ list:
       toyName:
         en: Legendary Spectral Skull
         fr: Crâne spectral légendaire
-        it: Teschio spettrale Legendary
+        it: TESCHIO SPETTRALE LEGGENDARIO
         de: Legendärer Spektralschädel
         es: Calavera espectral legendaria
         mx: Calavera espectral legendaria
@@ -5470,7 +5470,7 @@ list:
         da: Flammebælg
         sv: Brinnande bälgare
         fi: Liekehtivä röyhtääjä
-        no: Branraper
+        no: Brannraper
         pt: Arroto de Chamas
     - decoId: 9
       yearCode: 3
@@ -6230,7 +6230,7 @@ list:
       da: Kaosfælde
       sv: Kaosfälla
       fi: Kaos-ansa
-      no: Kaosfelle
+      no: Kaos-felle
       pt: Armadilha Kaos
     element: 11
     variants:
@@ -6263,7 +6263,7 @@ list:
         da: Kaosfælde
         sv: Kaosfälla
         fi: Kaos-ansa
-        no: Kaosfelle
+        no: Kaos-felle
         pt: Armadilha Kaos
     - decoId: 31
       yearCode: 3
@@ -6331,18 +6331,18 @@ list:
         no: 
         pt: 
       toyName:
-        en: Hand of Fate, Legendary
-        fr: Hand of Fate, Legendary
-        it: Mani di fato, Legendary
+        en: Legendary Hand of Fate
+        fr: Légendaire main du destin
+        it: Mani di fato leggendarie
         de: Legendäre Schicksalshand
-        es: Mano del Destino, Legendary
-        mx: Mano del Destino, Legendary
-        nl: Lotshand, Legendary
-        da: Skæbnens hånd, Legendary
-        sv: Ödets hand, Legendary
-        fi: Kohtalon koura, legendaarinen
-        no: Legendary Skjebnens hånd
-        pt: Mão do Destino, Legendary
+        es: Mano del Destino Legendary
+        mx: Mano del Destino Legendary
+        nl: Legendarische Lotshand
+        da: Skæbnens legendariske hånd
+        sv: Legendarisk ödets hand
+        fi: Legendaarinen kohtalon koura
+        no: Legendarisk Skjebnens hånd
+        pt: Mão do Destino Lendária
   - toyId: 231
     toyName:
       en: Piggy Bank
@@ -6391,6 +6391,115 @@ list:
       pt: Falador Tiki
     element: 0
     variants:
+  - toyId: 235
+    toyName:
+      en: Imaginite Chest
+      fr: Coffre d'Imaginite
+      it: Forziere di Imaginite
+      de: Imaginite-Kiste
+      es: Cofre de Imaginite
+      mx: Cofre de Imaginite
+      nl: Imaginite-kist
+      da: Imaginite-kiste
+      sv: Imaginite-kista
+      fi: Imaginite-arkku
+      no: Imaginitekiste
+      pt: Baús de Imaginite
+    element: 0
+    variants:
+    - decoId: 1
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Common Imaginite Chest
+        fr: Common Imaginite Chest
+        it: Common Imaginite Chest
+        de: Common Imaginite Chest
+        es: Common Imaginite Chest
+        mx: Common Imaginite Chest
+        nl: Common Imaginite Chest
+        da: Common Imaginite Chest
+        sv: Common Imaginite Chest
+        fi: Common Imaginite Chest
+        no: Common Imaginite Chest
+        pt: Common Imaginite Chest
+      toyName:
+        en: 
+        fr: 
+        it: 
+        de: 
+        es: 
+        mx: 
+        nl: 
+        da: 
+        sv: 
+        fi: 
+        no: 
+        pt: 
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: 
+        fr: 
+        it: 
+        de: 
+        es: 
+        mx: 
+        nl: 
+        da: 
+        sv: 
+        fi: 
+        no: 
+        pt: 
+      toyName:
+        en: 
+        fr: 
+        it: 
+        de: 
+        es: 
+        mx: 
+        nl: 
+        da: 
+        sv: 
+        fi: 
+        no: 
+        pt: 
+    - decoId: 3
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: 
+        fr: 
+        it: 
+        de: 
+        es: 
+        mx: 
+        nl: 
+        da: 
+        sv: 
+        fi: 
+        no: 
+        pt: 
+      toyName:
+        en: 
+        fr: 
+        it: 
+        de: 
+        es: 
+        mx: 
+        nl: 
+        da: 
+        sv: 
+        fi: 
+        no: 
+        pt: 
   - toyId: 300
     toyName:
       en: Dragon's Peak
@@ -6533,6 +6642,38 @@ list:
       fi: Keskiyömuseo
       no: Midnattsmuseet
       pt: Museu da Meia-noite
+    element: 0
+    variants:
+  - toyId: 310
+    toyName:
+      en: Gryphon Park Observatory
+      fr: Observatoire du parc des Griffons
+      it: Osservatorio del Parco dei Grifoni
+      de: Greifpark-Sternwarte
+      es: Observatorio del parque de grifos
+      mx: Observatorio del parque de grifos
+      nl: Griffioenpark-observatorium
+      da: Grifparkens observatorium
+      sv: Gripparkens observatorium
+      fi: Aarnikotkapuiston observatorio
+      no: Observatoriet i Griffeparken
+      pt: Observatório do Parque dos Grifos
+    element: 0
+    variants:
+  - toyId: 311
+    toyName:
+      en: Enchanted Elven Forest
+      fr: Forêt enchantée des Elfes
+      it: Foresta elfica incantata
+      de: Verzauberter Elfenwald
+      es: Bosque élfico encantado
+      mx: Bosque élfico encantado
+      nl: Betoverd Elfenbos.
+      da: Den fortryllede elverskov
+      sv: Förtrollade alvskogen
+      fi: Haltijoiden lumottu metsä
+      no: Den forheksede alveskogen
+      pt: Floresta Élfica Encantada
     element: 0
     variants:
   - toyId: 404
@@ -6817,7 +6958,7 @@ list:
         sv: Legendary Blades
         fi: Legendary Blades
         no: Legendary Blades
-        pt: Lâminas Lendárias
+        pt: Legendary Blades
   - toyId: 454
     toyName:
       en: Wallop
@@ -7053,7 +7194,7 @@ list:
         da: Dark Snap Shot
         sv: Dark Snap Shot
         fi: Dark Snap Shot
-        no: Dark Super Shot
+        no: Dark Snap Shot
         pt: Dark Snap Shot
     - decoId: 4
       yearCode: 3
@@ -7429,10 +7570,10 @@ list:
         mx: Legendary Bushwhack
         nl: Legendary Bushwack
         da: Legendary Bushwhack
-        sv: Legendary Bushwack
+        sv: Legendary Bushwhack
         fi: Legendary Bushwhack
         no: Legendary Bushwhack
-        pt: Bushwhack Lendário
+        pt: Legendary Bushwhack
   - toyId: 475
     toyName:
       en: Tuff Luck
@@ -7493,7 +7634,7 @@ list:
         nl: Dark Food Fight
         da: Dark Food Fight
         sv: Dark Food Fight
-        fi: Dark Food Figfht
+        fi: Dark Food Fight
         no: Dark Food Fight
         pt: Dark Food Fight
   - toyId: 477
@@ -8019,6 +8160,2198 @@ list:
       no: Eye-Small
       pt: Eye-Small
     element: 6
+    variants:
+  - toyId: 601
+    toyName:
+      en: King Pen
+      fr: King Pen
+      it: King Pen
+      de: King Pen
+      es: King Pen
+      mx: King Pen
+      nl: King Pen
+      da: King Pen
+      sv: King Pen
+      fi: King Pen
+      no: King Pen
+      pt: King Pen
+    element: 2
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Dark King Pen
+        fr: Dark King Pen
+        it: Dark King Pen
+        de: Dark King Pen
+        es: Dark King Pen
+        mx: Dark King Pen
+        nl: Dark King Pen
+        da: Dark King Pen
+        sv: Dark King Pen
+        fi: Dark King Pen
+        no: Dark King Pen
+        pt: Dark King Pen
+  - toyId: 602
+    toyName:
+      en: Tri-Tip
+      fr: Tri-Tip
+      it: Tri-Tip
+      de: Tri-Tip
+      es: Tri-Tip
+      mx: Tri-Tip
+      nl: Tri-Tip
+      da: Tri-Tip
+      sv: Tri-Tip
+      fi: Tri-Tip
+      no: Tri-Tip
+      pt: Tri-Tip
+    element: 1
+    variants:
+    - decoId: 3
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Legendary Tri-Tip
+        fr: Legendary Tri-Tip
+        it: Legendary Tri-Tip
+        de: Legendary Tri-Tip
+        es: Legendary Tri Tip
+        mx: Legendary Tri Tip
+        nl: Legendary Tri-Tip
+        da: Legendary Tri-Tip
+        sv: Legendary Tri-Tip
+        fi: Legendary Tri-Tip
+        no: Legendary Tri-Tip
+        pt: Legendary Tri-Tip
+  - toyId: 603
+    toyName:
+      en: Chopscotch
+      fr: Chopscotch
+      it: Chopscotch
+      de: Chopscotch
+      es: Chopscotch
+      mx: Chopscotch
+      nl: Chopscotch
+      da: Chopscotch
+      sv: Chopscotch
+      fi: Chopscotch
+      no: Chopscotch
+      pt: Chopscotch
+    element: 6
+    variants:
+    - decoId: 21
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Candy-Coated Chopscotch
+        fr: Candy-Coated Chopscotch
+        it: Candy-Coated Chopscotch
+        de: Candy-Coated Chopscotch
+        es: Candy-Coated Chopscotch
+        mx: Candy-Coated Chopscotch
+        nl: Candy-Coated Chopscotch
+        da: Slikovertrukket Chopscotch
+        sv: Candy-Coated Chopscotch
+        fi: Candy-Coated Chopscotch
+        no: Candy-Coated Chopscotch
+        pt: Candy-Coated Chopscotch
+  - toyId: 604
+    toyName:
+      en: Boom Bloom
+      fr: Boom Bloom
+      it: Boom Bloom
+      de: Boom Bloom
+      es: Boom Bloom
+      mx: Boom Bloom
+      nl: Boom Bloom
+      da: Boom Bloom
+      sv: Boom Bloom
+      fi: Boom Bloom
+      no: Boom Bloom
+      pt: Boom Bloom
+    element: 5
+    variants:
+  - toyId: 605
+    toyName:
+      en: Pit Boss
+      fr: Pit Boss
+      it: Pit Boss
+      de: Pit Boss
+      es: Pit Boss
+      mx: Pit Boss
+      nl: Pit Boss
+      da: Pit Boss
+      sv: Pit Boss
+      fi: Pit Boss
+      no: Pit Boss
+      pt: Pit Boss
+    element: 6
+    variants:
+    - decoId: 3
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Legendary Pit Boss
+        fr: Legendary Pit Boss
+        it: Legendary Pit Boss
+        de: Legendary Pit Boss
+        es: Pit Boss legendario
+        mx: Pit Boss legendario
+        nl: Legendary Pit Boss
+        da: Legendary Pit Boss
+        sv: Legendary Pit Boss
+        fi: Legendary Pit Boss
+        no: Legendary Pit Boss
+        pt: Legendary Pit Boss
+  - toyId: 606
+    toyName:
+      en: Barbella
+      fr: Barbella
+      it: Barbella
+      de: Barbella
+      es: Barbella
+      mx: Barbella
+      nl: Barbella
+      da: Barbella
+      sv: Barbella
+      fi: Barbella
+      no: Barbella
+      pt: Barbella
+    element: 1
+    variants:
+  - toyId: 607
+    toyName:
+      en: Air Strike
+      fr: Air Strike
+      it: Air Strike
+      de: Air Strike
+      es: Air Strike
+      mx: Air Strike
+      nl: Air Strike
+      da: Air Strike
+      sv: Air Strike
+      fi: Air Strike
+      no: Air Strike
+      pt: Air Strike
+    element: 3
+    variants:
+    - decoId: 13
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Egg Bomber Air Strike
+        fr: Egg Bomber Air Strike
+        it: Egg Bomber Air Strike
+        de: Egg Bomber Air Strike
+        es: Egg Bomber Air Strike
+        mx: Egg Bomber Air Strike
+        nl: Egg Bomber Air Strike
+        da: Æggebomberens luftangreb
+        sv: Egg Bomber Air Strike
+        fi: Egg Bomber Air Strike
+        no: Egg Bomber Air Strike
+        pt: Egg Bomber Air Strike
+  - toyId: 608
+    toyName:
+      en: Ember
+      fr: Ember
+      it: Ember
+      de: Ember
+      es: Ember
+      mx: Ember
+      nl: Ember
+      da: Ember
+      sv: Ember
+      fi: Ember
+      no: Ember
+      pt: Ember
+    element: 4
+    variants:
+  - toyId: 609
+    toyName:
+      en: Ambush
+      fr: Ambush
+      it: Ambush
+      de: Ambush
+      es: Ambush
+      mx: Ambush
+      nl: Ambush
+      da: Ambush
+      sv: Ambush
+      fi: Ambush
+      no: Ambush
+      pt: Ambush
+    element: 5
+    variants:
+  - toyId: 610
+    toyName:
+      en: Dr. Krankcase
+      fr: Dr. Krankcase
+      it: Dr. Krankcase
+      de: Dr. Krankcase
+      es: Dr. Krankcase
+      mx: Dr. Krankcase
+      nl: Dr. Krankcase
+      da: Dr. Krankcase
+      sv: Dr. Krankcase
+      fi: Dr. Krankcase
+      no: Dr. Krankcase
+      pt: Dr. Krankcase
+    element: 8
+    variants:
+  - toyId: 611
+    toyName:
+      en: Hood Sickle
+      fr: Hood Sickle
+      it: Hood Sickle
+      de: Hood Sickle
+      es: Hood Sickle
+      mx: Hood Sickle
+      nl: Hood Sickle
+      da: Hood Sickle
+      sv: Hood Sickle
+      fi: Hood Sickle
+      no: Hood Sickle
+      pt: Hood Sickle
+    element: 10
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Steel-plated Hood Sickle
+        fr: Steel-plated Hood Sickle
+        it: Steel-plated Hood Sickle
+        de: Steel-plated Hood Sickle
+        es: Steel-plated Hood Sickle
+        mx: Steel-plated Hood Sickle
+        nl: Steel-plated Hood Sickle
+        da: Steel-plated Hood Sickle
+        sv: Steel-plated Hood Sickle
+        fi: Steel-plated Hood Sickle
+        no: Steel-plated Hood Sickle
+        pt: Steel-plated Hood Sickle
+  - toyId: 612
+    toyName:
+      en: Tae Kwon Crow
+      fr: Tae Kwon Crow
+      it: Tae Kwon Crow
+      de: Tae Kwon Crow
+      es: Tae Kwon Crow
+      mx: Tae Kwon Crow
+      nl: Tae Kwon Crow
+      da: Tae Kwon Crow
+      sv: Tae Kwon Crow
+      fi: Tae Kwon Crow
+      no: Tae Kwon Crow
+      pt: Tae Kwon Crow
+    element: 4
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Mystical Tae Kwon Crow
+        fr: Mystical Tae Kwon Crow
+        it: Mystical Tae Kwon Crow
+        de: Mystical Tae Kwon Crow
+        es: Mystical Tae Kwon Crow
+        mx: Mystical Tae Kwon Crow
+        nl: Mystical Tae Kwon Crow
+        da: Mystisk Tae Kwon Crow
+        sv: Mystical Tae Kwon Crow
+        fi: Mystical Tae Kwon Crow
+        no: Mystical Tae Kwon Crow
+        pt: Mystical Tae Kwon Crow
+  - toyId: 613
+    toyName:
+      en: Golden Queen
+      fr: Golden Queen
+      it: Golden Queen
+      de: Golden Queen
+      es: Golden Queen
+      mx: Golden Queen
+      nl: Golden Queen
+      da: Golden Queen
+      sv: Golden Queen
+      fi: Golden Queen
+      no: Golden Queen
+      pt: Golden Queen
+    element: 1
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special 
+        fr: Special 
+        it: Special 
+        de: Special 
+        es: Special 
+        mx: Special 
+        nl: Special 
+        da: Special 
+        sv: Special 
+        fi: Special 
+        no: Special 
+        pt: Special 
+      toyName:
+        en: Dark Golden Queen
+        fr: Dark Golden Queen
+        it: Dark Golden Queen
+        de: Dark Golden Queen
+        es: Dark Golden Queen
+        mx: Dark Golden Queen
+        nl: Dark Golden Queen
+        da: Dark Golden Queen
+        sv: Dark Golden Queen
+        fi: Dark Golden Queen
+        no: Dark Golden Queen
+        pt: Dark Golden Queen
+  - toyId: 614
+    toyName:
+      en: Wolfgang
+      fr: Wolfgang
+      it: Wolfgang
+      de: Wolfgang
+      es: Wolfgang
+      mx: Wolfgang
+      nl: Wolfgang
+      da: Wolfgang
+      sv: Wolfgang
+      fi: Wolfgang
+      no: Wolfgang
+      pt: Wolfgang
+    element: 6
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Dark Wolfgang
+        fr: Dark Wolfgang
+        it: Dark Wolfgang
+        de: Dark Wolfgang
+        es: Dark Wolfgang
+        mx: Dark Wolfgang
+        nl: Dark Wolfgang
+        da: Dark Wolfgang
+        sv: Dark Wolfgang
+        fi: Dark Wolfgang
+        no: Dark Wolfgang
+        pt: Dark Wolfgang
+  - toyId: 615
+    toyName:
+      en: Pain-Yatta
+      fr: Pain-Yatta
+      it: Pain-Yatta
+      de: Pain-Yatta
+      es: Pain-Yatta
+      mx: Pain-Yatta
+      nl: Pain-Yatta
+      da: Pain-Yatta
+      sv: Pain-Yatta
+      fi: Pain-Yatta
+      no: Pain-Yatta
+      pt: Pain-Yatta
+    element: 7
+    variants:
+  - toyId: 616
+    toyName:
+      en: Mysticat
+      fr: Mysticat
+      it: Mysticat
+      de: Mysticat
+      es: Mysticat
+      mx: Mysticat
+      nl: Mysticat
+      da: Mysticat
+      sv: Mysticat
+      fi: Mysticat
+      no: Mysticat
+      pt: Mysticat
+    element: 7
+    variants:
+  - toyId: 617
+    toyName:
+      en: Starcast
+      fr: Starcast
+      it: Starcast
+      de: Starcast
+      es: Starcast
+      mx: Starcast
+      nl: Starcast
+      da: Starcast
+      sv: Starcast
+      fi: Starcast
+      no: Starcast
+      pt: Starcast
+    element: 10
+    variants:
+  - toyId: 618
+    toyName:
+      en: Buckshot
+      fr: Buckshot
+      it: Buckshot
+      de: Buckshot
+      es: Buckshot
+      mx: Buckshot
+      nl: Buckshot
+      da: Buckshot
+      sv: Buckshot
+      fi: Buckshot
+      no: Buckshot
+      pt: Buckshot
+    element: 7
+    variants:
+    - decoId: 12
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Heartbreaker Buckshot
+        fr: Heartbreaker Buckshot
+        it: Heartbreaker Buckshot
+        de: Heartbreaker Buckshot
+        es: Heartbreaker Buckshot
+        mx: Heartbreaker Buckshot
+        nl: Heartbreaker Buckshot
+        da: Hjerteknuserskud
+        sv: Heartbreaker Buckshot
+        fi: Heartbreaker Buckshot
+        no: Heartbreaker Buckshot
+        pt: Heartbreaker Buckshot
+  - toyId: 619
+    toyName:
+      en: Aurora
+      fr: Aurora
+      it: Aurora
+      de: Aurora
+      es: Aurora
+      mx: Aurora
+      nl: Aurora
+      da: Aurora
+      sv: Aurora
+      fi: Aurora
+      no: Aurora
+      pt: Aurora
+    element: 9
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Solar Flare Aurora
+        fr: Solar Flare Aurora
+        it: Solar Flare Aurora
+        de: Solar Flare Aurora
+        es: Solar Flare Aurora
+        mx: Solar Flare Aurora
+        nl: Solar Flare Aurora
+        da: Solmorgenrøde
+        sv: Solar Flare Aurora
+        fi: Solar Flare Aurora
+        no: Solar Flare Aurora
+        pt: Solar Flare Aurora
+  - toyId: 620
+    toyName:
+      en: Flare Wolf
+      fr: Flare Wolf
+      it: Flare Wolf
+      de: Flare Wolf
+      es: Flare Wolf
+      mx: Flare Wolf
+      nl: Flare Wolf
+      da: Flare Wolf
+      sv: Flare Wolf
+      fi: Flare Wolf
+      no: Flare Wolf
+      pt: Flare Wolf
+    element: 4
+    variants:
+    - decoId: 13
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Hard-Boiled Flare Wolf
+        fr: Hard-Boiled Flare Wolf
+        it: Hard-Boiled Flare Wolf
+        de: Hard-Boiled Flare Wolf
+        es: Hard-Boiled Flare Wolf
+        mx: Hard-Boiled Flare Wolf
+        nl: Hard-Boiled Flare Wolf
+        da: Hårdkogt Flare Wolf
+        sv: Hard-Boiled Flare Wolf
+        fi: Hard-Boiled Flare Wolf
+        no: Hard-Boiled Flare Wolf
+        pt: Hard-Boiled Flare Wolf
+  - toyId: 621
+    toyName:
+      en: Chompy Mage
+      fr: Chompy Mage
+      it: Chompy Mage
+      de: Chompy Mage
+      es: Chompy Mage
+      mx: Chompy Mage
+      nl: Chompy Mage
+      da: Chompy Mage
+      sv: Chompy Mage
+      fi: Chompy Mage
+      no: Chompy Mage
+      pt: Chompy Mage
+    element: 5
+    variants:
+    - decoId: 14
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Jingle Bell Chompy Mage
+        fr: Jingle Bell Chompy Mage
+        it: Jingle Bell Chompy Mage
+        de: Jingle Bell Chompy Mage
+        es: Jingle Bell Chompy Mage
+        mx: Jingle Bell Chompy Mage
+        nl: Jingle Bell Chompy Mage
+        da: Jingle Bell Chompy Mage
+        sv: Jingle Bell Chompy Mage
+        fi: Jingle Bell Chompy Mage
+        no: Jingle Bell Chompy Mage
+        pt: Jingle Bell Chompy Mage
+  - toyId: 622
+    toyName:
+      en: Bad Juju
+      fr: Bad Juju
+      it: Bad Juju
+      de: Bad Juju
+      es: Bad Juju
+      mx: Bad Juju
+      nl: Bad Juju
+      da: Bad Juju
+      sv: Bad Juju
+      fi: Bad Juju
+      no: Bad Juju
+      pt: Bad Juju
+    element: 3
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Special
+        fr: Special
+        it: Special
+        de: Special
+        es: Special
+        mx: Special
+        nl: Special
+        da: Special
+        sv: Special
+        fi: Special
+        no: Special
+        pt: Special
+      toyName:
+        en: Mystical Bad Juju
+        fr: Mystical Bad Juju
+        it: Mystical Bad Juju
+        de: Mystical Bad Juju
+        es: Mystical Bad Juju
+        mx: Mystical Bad Juju
+        nl: Mystical Bad Juju
+        da: Mystisk Bad Juju
+        sv: Mystical Bad Juju
+        fi: Mystical Bad Juju
+        no: Mystical Bad Juju
+        pt: Mystical Bad Juju
+  - toyId: 623
+    toyName:
+      en: Grave Clobber
+      fr: Grave Clobber
+      it: Grave Clobber
+      de: Grave Clobber
+      es: Grave Clobber
+      mx: Grave Clobber
+      nl: Grave Clobber
+      da: Grave Clobber
+      sv: Grave Clobber
+      fi: Grave Clobber
+      no: Grave Clobber
+      pt: Grave Clobber
+    element: 2
+    variants:
+  - toyId: 624
+    toyName:
+      en: Blaster-Tron
+      fr: Blaster-Tron
+      it: Blaster-Tron
+      de: Blaster-Tron
+      es: Blaster-Tron
+      mx: Blaster-Tron
+      nl: Blaster-Tron
+      da: Blaster-Tron
+      sv: Blaster-Tron
+      fi: Blaster-Tron
+      no: Blaster-Tron
+      pt: Blaster-Tron
+    element: 9
+    variants:
+  - toyId: 625
+    toyName:
+      en: RO-BOW
+      fr: RO-BOW
+      it: RO-BOW
+      de: RO-BOW
+      es: RO-BOW
+      mx: RO-BOW
+      nl: RO-BOW
+      da: RO-BOW
+      sv: RO-BOW
+      fi: RO-BOW
+      no: RO-BOW
+      pt: RO-BOW
+    element: 8
+    variants:
+  - toyId: 626
+    toyName:
+      en: Chain Reaction
+      fr: Chain Reaction
+      it: Chain Reaction
+      de: Chain Reaction
+      es: Chain Reaction
+      mx: Chain Reaction
+      nl: Chain Reaction
+      da: Chain Reaction
+      sv: Chain Reaction
+      fi: Chain Reaction
+      no: Chain Reaction
+      pt: Chain Reaction
+    element: 8
+    variants:
+  - toyId: 627
+    toyName:
+      en: Kaos
+      fr: Kaos
+      it: Kaos
+      de: Kaos
+      es: Kaos
+      mx: Kaos
+      nl: Kaos
+      da: Kaos
+      sv: Kaos
+      fi: Kaos
+      no: Kaos
+      pt: Kaos
+    element: 11
+    variants:
+  - toyId: 628
+    toyName:
+      en: Wild Storm
+      fr: Wild Storm
+      it: Wild Storm
+      de: Wild Storm
+      es: Wild Storm
+      mx: Wild Storm
+      nl: Wild Storm
+      da: Wild Storm
+      sv: Wild Storm
+      fi: Wild Storm
+      no: Wild Storm
+      pt: Wild Storm
+    element: 3
+    variants:
+  - toyId: 629
+    toyName:
+      en: Tidepool
+      fr: Tidepool
+      it: Tidepool
+      de: Tidepool
+      es: Tidepool
+      mx: Tidepool
+      nl: Tidepool
+      da: Tidepool
+      sv: Tidepool
+      fi: Tidepool
+      no: Tidepool
+      pt: Tidepool
+    element: 2
+    variants:
+  - toyId: 630
+    toyName:
+      en: Crash Bandicoot
+      fr: Crash Bandicoot
+      it: Crash Bandicoot
+      de: Crash Bandicoot
+      es: Crash Bandicoot
+      mx: Crash Bandicoot
+      nl: Crash Bandicoot
+      da: Crash Bandicoot
+      sv: Crash Bandicoot
+      fi: Crash Bandicoot
+      no: Crash Bandicoot
+      pt: Crash Bandicoot
+    element: 5
+    variants:
+  - toyId: 631
+    toyName:
+      en: Dr. Neo Cortex
+      fr: Dr. Neo Cortex
+      it: Dr. Neo Cortex
+      de: Dr. Neo Cortex
+      es: Dr. Neo Cortex
+      mx: Dr. Neo Cortex
+      nl: Dr. Neo Cortex
+      da: Dr. Neo Cortex
+      sv: Dr. Neo Cortex
+      fi: Dr. Neo Cortex
+      no: Dr. Neo Cortex
+      pt: Dr. Neo Cortex
+    element: 8
+    variants:
+  - toyId: 660
+    toyName:
+      en: Magic Creation Crystal
+      fr: Magic Creation Crystal
+      it: Magic Creation Crystal
+      de: Magic Creation Crystal
+      es: Magic Creation Crystal
+      mx: Magic Creation Crystal
+      nl: Magic Creation Crystal
+      da: Magic Creation Crystal
+      sv: Magic Creation Crystal
+      fi: Magic Creation Crystal
+      no: Magic Creation Crystal
+      pt: Magic Creation Crystal
+    element: 0
+    variants:
+  - toyId: 661
+    toyName:
+      en: Magic Creation Crystal
+      fr: Magic Creation Crystal
+      it: Magic Creation Crystal
+      de: Magic Creation Crystal
+      es: Magic Creation Crystal
+      mx: Magic Creation Crystal
+      nl: Magic Creation Crystal
+      da: Magic Creation Crystal
+      sv: Magic Creation Crystal
+      fi: Magic Creation Crystal
+      no: Magic Creation Crystal
+      pt: Magic Creation Crystal
+    element: 0
+    variants:
+  - toyId: 680
+    toyName:
+      en: Magic Creation Crystal
+      fr: Magic Creation Crystal
+      it: Magic Creation Crystal
+      de: Magic Creation Crystal
+      es: Magic Creation Crystal
+      mx: Magic Creation Crystal
+      nl: Magic Creation Crystal
+      da: Magic Creation Crystal
+      sv: Magic Creation Crystal
+      fi: Magic Creation Crystal
+      no: Magic Creation Crystal
+      pt: Magic Creation Crystal
+    element: 7
+    variants:
+    - decoId: 4
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Magic Creation Crystal
+        fr: Magic Creation Crystal
+        it: Magic Creation Crystal
+        de: Magic Creation Crystal
+        es: Magic Creation Crystal
+        mx: Magic Creation Crystal
+        nl: Magic Creation Crystal
+        da: Magic Creation Crystal
+        sv: Magic Creation Crystal
+        fi: Magic Creation Crystal
+        no: Magic Creation Crystal
+        pt: Magic Creation Crystal
+      toyName:
+        en: Magic Creation Crystal
+        fr: Cristal de création de la Magie
+        it: Cristallo creazione della Magia
+        de: Magiekreationskristall
+        es: Cristal de creación de Magia
+        mx: Cristal de creación de Magia
+        nl: Magie-Creatiekristal
+        da: Magiskabelseskrystal
+        sv: Magiskapelsekristall
+        fi: Taikuuden luomakristalli
+        no: Magiskapelseskrystall
+        pt: Cristal Criador de Magia
+    - decoId: 8
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Legendary Magic Creation Crystal
+        fr: Legendary Magic Creation Crystal
+        it: Legendary Magic Creation Crystal
+        de: Legendary Magic Creation Crystal
+        es: Legendary Magic Creation Crystal
+        mx: Legendary Magic Creation Crystal
+        nl: Legendary Magic Creation Crystal
+        da: Legendary Magic Creation Crystal
+        sv: Legendary Magic Creation Crystal
+        fi: Legendary Magic Creation Crystal
+        no: Legendary Magic Creation Crystal
+        pt: Legendary Magic Creation Crystal
+      toyName:
+        en: Legendary Magic Creation Crystal
+        fr: Cristal légendaire de création de la Magie
+        it: Cristallo creazione leggendario della Magia
+        de: Legendärer Magiekreationskristall
+        es: Cristal de creación de Magia legendario
+        mx: Cristal de creación de Magia legendario
+        nl: Legendarisch Magie-Creatiekristal
+        da: Legendarisk magiskabelseskrystal
+        sv: Legendarisk magiskapelsekristall
+        fi: Legendaarinen taikuuden luomakristalli
+        no: Legendarisk magiskapelseskrystall
+        pt: Cristal Criador Lendário de Magia
+    - decoId: 8
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Magic Creation Crystal
+        fr: Magic Creation Crystal
+        it: Magic Creation Crystal
+        de: Magic Creation Crystal
+        es: Magic Creation Crystal
+        mx: Magic Creation Crystal
+        nl: Magic Creation Crystal
+        da: Magic Creation Crystal
+        sv: Magic Creation Crystal
+        fi: Magic Creation Crystal
+        no: Magic Creation Crystal
+        pt: Magic Creation Crystal
+      toyName:
+        en: Magic Creation Crystal
+        fr: Cristal de création de la Magie
+        it: Cristallo creazione della Magia
+        de: Magiekreationskristall
+        es: Cristal de creación de Magia
+        mx: Cristal de creación de Magia
+        nl: Magie-Creatiekristal
+        da: Magiskabelseskrystal
+        sv: Magiskapelsekristall
+        fi: Taikuuden luomakristalli
+        no: Magiskapelseskrystall
+        pt: Cristal Criador de Magia
+    - decoId: 27
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Magic Creation Crystal
+        fr: Magic Creation Crystal
+        it: Magic Creation Crystal
+        de: Magic Creation Crystal
+        es: Magic Creation Crystal
+        mx: Magic Creation Crystal
+        nl: Magic Creation Crystal
+        da: Magic Creation Crystal
+        sv: Magic Creation Crystal
+        fi: Magic Creation Crystal
+        no: Magic Creation Crystal
+        pt: Magic Creation Crystal
+      toyName:
+        en: Magic Creation Crystal
+        fr: Cristal de création de la Magie
+        it: Cristallo creazione della Magia
+        de: Magiekreationskristall
+        es: Cristal de creación de Magia
+        mx: Cristal de creación de Magia
+        nl: Magie-Creatiekristal
+        da: Magiskabelseskrystal
+        sv: Magiskapelsekristall
+        fi: Taikuuden luomakristalli
+        no: Magiskapelseskrystall
+        pt: Cristal Criador de Magia
+  - toyId: 681
+    toyName:
+      en: Water Creation Crystal
+      fr: Water Creation Crystal
+      it: Water Creation Crystal
+      de: Water Creation Crystal
+      es: Water Creation Crystal
+      mx: Water Creation Crystal
+      nl: Water Creation Crystal
+      da: Water Creation Crystal
+      sv: Water Creation Crystal
+      fi: Water Creation Crystal
+      no: Water Creation Crystal
+      pt: Water Creation Crystal
+    element: 2
+    variants:
+    - decoId: 20
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Water Creation Crystal
+        fr: Water Creation Crystal
+        it: Water Creation Crystal
+        de: Water Creation Crystal
+        es: Water Creation Crystal
+        mx: Water Creation Crystal
+        nl: Water Creation Crystal
+        da: Water Creation Crystal
+        sv: Water Creation Crystal
+        fi: Water Creation Crystal
+        no: Water Creation Crystal
+        pt: Water Creation Crystal
+      toyName:
+        en: Water Creation Crystal
+        fr: Cristal de création de l'Eau
+        it: Cristallo creazione dell'Acqua
+        de: Wasserkreationskristall
+        es: Cristal de creación de Agua
+        mx: Cristal de creación de Agua
+        nl: Water-Creatiekristal
+        da: Vandskabelseskrystal
+        sv: Vattenskapelsekristall
+        fi: Veden luomakristalli
+        no: Vannskapelseskrystall
+        pt: Cristal Criador de Água
+    - decoId: 24
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Water Creation Crystal
+        fr: Water Creation Crystal
+        it: Water Creation Crystal
+        de: Water Creation Crystal
+        es: Water Creation Crystal
+        mx: Water Creation Crystal
+        nl: Water Creation Crystal
+        da: Water Creation Crystal
+        sv: Water Creation Crystal
+        fi: Water Creation Crystal
+        no: Water Creation Crystal
+        pt: Water Creation Crystal
+      toyName:
+        en: Water Creation Crystal
+        fr: Cristal de création de l'Eau
+        it: Cristallo creazione dell'Acqua
+        de: Wasserkreationskristall
+        es: Cristal de creación de Agua
+        mx: Cristal de creación de Agua
+        nl: Water-Creatiekristal
+        da: Vandskabelseskrystal
+        sv: Vattenskapelsekristall
+        fi: Veden luomakristalli
+        no: Vannskapelseskrystall
+        pt: Cristal Criador de Água
+    - decoId: 28
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Water Creation Crystal 
+        fr: Water Creation Crystal 
+        it: Water Creation Crystal 
+        de: Water Creation Crystal 
+        es: Water Creation Crystal 
+        mx: Water Creation Crystal 
+        nl: Water Creation Crystal 
+        da: Water Creation Crystal 
+        sv: Water Creation Crystal 
+        fi: Water Creation Crystal 
+        no: Water Creation Crystal 
+        pt: Water Creation Crystal 
+      toyName:
+        en: Water Creation Crystal
+        fr: Cristal de création de l'Eau
+        it: Cristallo creazione dell'Acqua
+        de: Wasserkreationskristall
+        es: Cristal de creación de Agua
+        mx: Cristal de creación de Agua
+        nl: Water-Creatiekristal
+        da: Vandskabelseskrystal
+        sv: Vattenskapelsekristall
+        fi: Veden luomakristalli
+        no: Vannskapelseskrystall
+        pt: Cristal Criador de Água
+  - toyId: 682
+    toyName:
+      en: Air Creation Crystal
+      fr: Air Creation Crystal
+      it: Air Creation Crystal
+      de: Air Creation Crystal
+      es: Air Creation Crystal
+      mx: Air Creation Crystal
+      nl: Air Creation Crystal
+      da: Air Creation Crystal
+      sv: Air Creation Crystal
+      fi: Air Creation Crystal
+      no: Air Creation Crystal
+      pt: Air Creation Crystal
+    element: 3
+    variants:
+    - decoId: 2
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Air Creation Crystal
+        fr: Air Creation Crystal
+        it: Air Creation Crystal
+        de: Air Creation Crystal
+        es: Air Creation Crystal
+        mx: Air Creation Crystal
+        nl: Air Creation Crystal
+        da: Air Creation Crystal
+        sv: Air Creation Crystal
+        fi: Air Creation Crystal
+        no: Air Creation Crystal
+        pt: Air Creation Crystal
+      toyName:
+        en: Air Creation Crystal
+        fr: Cristal de création de l'Air
+        it: Cristallo creazione dell'Aria
+        de: Luftkreationskristall
+        es: Cristal de creación de Aire
+        mx: Cristal de creación de Aire
+        nl: Lucht-Creatiekristal
+        da: Luftskabelseskrystal
+        sv: Luftskapelsekristall
+        fi: Ilman luomakristalli
+        no: Luftskapelseskrystall
+        pt: Cristal Criador de Ar
+    - decoId: 7
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Air Creation Crystal
+        fr: Air Creation Crystal
+        it: Air Creation Crystal
+        de: Air Creation Crystal
+        es: Air Creation Crystal
+        mx: Air Creation Crystal
+        nl: Air Creation Crystal
+        da: Air Creation Crystal
+        sv: Air Creation Crystal
+        fi: Air Creation Crystal
+        no: Air Creation Crystal
+        pt: Air Creation Crystal
+      toyName:
+        en: Air Creation Crystal
+        fr: Cristal de création de l'Air
+        it: Cristallo creazione dell'Aria
+        de: Luftkreationskristall
+        es: Cristal de creación de Aire
+        mx: Cristal de creación de Aire
+        nl: Lucht-Creatiekristal
+        da: Luftskabelseskrystal
+        sv: Luftskapelsekristall
+        fi: Ilman luomakristalli
+        no: Luftskapelseskrystall
+        pt: Cristal Criador de Ar
+    - decoId: 18
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Air Creation Crystal
+        fr: Air Creation Crystal
+        it: Air Creation Crystal
+        de: Air Creation Crystal
+        es: Air Creation Crystal
+        mx: Air Creation Crystal
+        nl: Air Creation Crystal
+        da: Air Creation Crystal
+        sv: Air Creation Crystal
+        fi: Air Creation Crystal
+        no: Air Creation Crystal
+        pt: Air Creation Crystal
+      toyName:
+        en: Air Creation Crystal
+        fr: Cristal de création de l'Air
+        it: Cristallo creazione dell'Aria
+        de: Luftkreationskristall
+        es: Cristal de creación de Aire
+        mx: Cristal de creación de Aire
+        nl: Lucht-Creatiekristal
+        da: Luftskabelseskrystal
+        sv: Luftskapelsekristall
+        fi: Ilman luomakristalli
+        no: Luftskapelseskrystall
+        pt: Cristal Criador de Ar
+  - toyId: 683
+    toyName:
+      en: Undead Creation Crystal
+      fr: Undead Creation Crystal
+      it: Undead Creation Crystal
+      de: Undead Creation Crystal
+      es: Undead Creation Crystal
+      mx: Undead Creation Crystal
+      nl: Undead Creation Crystal
+      da: Undead Creation Crystal
+      sv: Undead Creation Crystal
+      fi: Undead Creation Crystal
+      no: Undead Creation Crystal
+      pt: Undead Creation Crystal
+    element: 6
+    variants:
+    - decoId: 9
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Undead Creation Crystal
+        fr: Undead Creation Crystal
+        it: Undead Creation Crystal
+        de: Undead Creation Crystal
+        es: Undead Creation Crystal
+        mx: Undead Creation Crystal
+        nl: Undead Creation Crystal
+        da: Undead Creation Crystal
+        sv: Undead Creation Crystal
+        fi: Undead Creation Crystal
+        no: Undead Creation Crystal
+        pt: Undead Creation Crystal
+      toyName:
+        en: Undead Creation Crystal
+        fr: Cristal de création des Morts-vivants
+        it: Cristallo creazione dei Non-morti
+        de: Gespensterkreationskristall
+        es: Cristal de creación de Muertos
+        mx: Cristal de creación de Muertos
+        nl: Ondood-Creatiekristal
+        da: Udødsskabelseskrystal
+        sv: Odöd skapelsekristall
+        fi: Epäkuoleman luomakristalli
+        no: Vandød skapelseskrystall
+        pt: Cristal Criador de Morto-vivo
+    - decoId: 23
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Undead Creation Crystal
+        fr: Undead Creation Crystal
+        it: Undead Creation Crystal
+        de: Undead Creation Crystal
+        es: Undead Creation Crystal
+        mx: Undead Creation Crystal
+        nl: Undead Creation Crystal
+        da: Undead Creation Crystal
+        sv: Undead Creation Crystal
+        fi: Undead Creation Crystal
+        no: Undead Creation Crystal
+        pt: Undead Creation Crystal
+      toyName:
+        en: Undead Creation Crystal
+        fr: Cristal de création des Morts-vivants
+        it: Cristallo creazione dei Non-morti
+        de: Gespensterkreationskristall
+        es: Cristal de creación de Muertos
+        mx: Cristal de creación de Muertos
+        nl: Ondood-Creatiekristal
+        da: Udødsskabelseskrystal
+        sv: Odöd skapelsekristall
+        fi: Epäkuoleman luomakristalli
+        no: Vandød skapelseskrystall
+        pt: Cristal Criador de Morto-vivo
+    - decoId: 25
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Undead Creation Crystal
+        fr: Undead Creation Crystal
+        it: Undead Creation Crystal
+        de: Undead Creation Crystal
+        es: Undead Creation Crystal
+        mx: Undead Creation Crystal
+        nl: Undead Creation Crystal
+        da: Undead Creation Crystal
+        sv: Undead Creation Crystal
+        fi: Undead Creation Crystal
+        no: Undead Creation Crystal
+        pt: Undead Creation Crystal
+      toyName:
+        en: Undead Creation Crystal
+        fr: Cristal de création des Morts-vivants
+        it: Cristallo creazione dei Non-morti
+        de: Gespensterkreationskristall
+        es: Cristal de creación de Muertos
+        mx: Cristal de creación de Muertos
+        nl: Ondood-Creatiekristal
+        da: Udødsskabelseskrystal
+        sv: Odöd skapelsekristall
+        fi: Epäkuoleman luomakristalli
+        no: Vandød skapelseskrystall
+        pt: Cristal Criador de Morto-vivo
+  - toyId: 684
+    toyName:
+      en: Tech Creation Crystal
+      fr: Tech Creation Crystal
+      it: Tech Creation Crystal
+      de: Tech Creation Crystal
+      es: Tech Creation Crystal
+      mx: Tech Creation Crystal
+      nl: Tech Creation Crystal
+      da: Tech Creation Crystal
+      sv: Tech Creation Crystal
+      fi: Tech Creation Crystal
+      no: Tech Creation Crystal
+      pt: Tech Creation Crystal
+    element: 8
+    variants:
+    - decoId: 13
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Tech Creation Crystal
+        fr: Tech Creation Crystal
+        it: Tech Creation Crystal
+        de: Tech Creation Crystal
+        es: Tech Creation Crystal
+        mx: Tech Creation Crystal
+        nl: Tech Creation Crystal
+        da: Tech Creation Crystal
+        sv: Tech Creation Crystal
+        fi: Tech Creation Crystal
+        no: Tech Creation Crystal
+        pt: Tech Creation Crystal
+      toyName:
+        en: Tech Creation Crystal
+        fr: Cristal de création Tech
+        it: Cristallo creazione della Tecnica
+        de: Technologiekreationskristall
+        es: Cristal de creación de Tecnología
+        mx: Cristal de creación de Tecnología
+        nl: Tech-Creatiekristal
+        da: Teknologiskabelseskrystal
+        sv: Teknologiskapelsekristall
+        fi: Tekniikan luomakristalli
+        no: Teknologiskapelseskrystall
+        pt: Cristal Criador de Tecnologia
+    - decoId: 21
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Tech Creation Crystal
+        fr: Tech Creation Crystal
+        it: Tech Creation Crystal
+        de: Tech Creation Crystal
+        es: Tech Creation Crystal
+        mx: Tech Creation Crystal
+        nl: Tech Creation Crystal
+        da: Tech Creation Crystal
+        sv: Tech Creation Crystal
+        fi: Tech Creation Crystal
+        no: Tech Creation Crystal
+        pt: Tech Creation Crystal
+      toyName:
+        en: Tech Creation Crystal
+        fr: Cristal de création Tech
+        it: Cristallo creazione della Tecnica
+        de: Technologiekreationskristall
+        es: Cristal de creación de Tecnología
+        mx: Cristal de creación de Tecnología
+        nl: Tech-Creatiekristal
+        da: Teknologiskabelseskrystal
+        sv: Teknologiskapelsekristall
+        fi: Tekniikan luomakristalli
+        no: Teknologiskapelseskrystall
+        pt: Cristal Criador de Tecnologia
+    - decoId: 5
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Tech Creation Crystal
+        fr: Tech Creation Crystal
+        it: Tech Creation Crystal
+        de: Tech Creation Crystal
+        es: Tech Creation Crystal
+        mx: Tech Creation Crystal
+        nl: Tech Creation Crystal
+        da: Tech Creation Crystal
+        sv: Tech Creation Crystal
+        fi: Tech Creation Crystal
+        no: Tech Creation Crystal
+        pt: Tech Creation Crystal
+      toyName:
+        en: Tech Creation Crystal
+        fr: Cristal de création Tech
+        it: Cristallo creazione della Tecnica
+        de: Technologiekreationskristall
+        es: Cristal de creación de Tecnología
+        mx: Cristal de creación de Tecnología
+        nl: Tech-Creatiekristal
+        da: Teknologiskabelseskrystal
+        sv: Teknologiskapelsekristall
+        fi: Tekniikan luomakristalli
+        no: Teknologiskapelseskrystall
+        pt: Cristal Criador de Tecnologia
+  - toyId: 685
+    toyName:
+      en: Fire Creation Crystal
+      fr: Fire Creation Crystal
+      it: Fire Creation Crystal
+      de: Fire Creation Crystal
+      es: Fire Creation Crystal
+      mx: Fire Creation Crystal
+      nl: Fire Creation Crystal
+      da: Fire Creation Crystal
+      sv: Fire Creation Crystal
+      fi: Fire Creation Crystal
+      no: Fire Creation Crystal
+      pt: Fire Creation Crystal
+    element: 4
+    variants:
+    - decoId: 1
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Fire Creation Crystal
+        fr: Fire Creation Crystal
+        it: Fire Creation Crystal
+        de: Fire Creation Crystal
+        es: Fire Creation Crystal
+        mx: Fire Creation Crystal
+        nl: Fire Creation Crystal
+        da: Fire Creation Crystal
+        sv: Fire Creation Crystal
+        fi: Fire Creation Crystal
+        no: Fire Creation Crystal
+        pt: Fire Creation Crystal
+      toyName:
+        en: Fire Creation Crystal
+        fr: Cristal de création du Feu
+        it: Cristallo creazione del Fuoco
+        de: Feuerkreationskristall
+        es: Cristal de creación de Fuego
+        mx: Cristal de creación de Fuego
+        nl: Vuur-Creatiekristal
+        da: Ildskabelseskrystal
+        sv: Eldskapelsekristall
+        fi: Tulen luomakristalli
+        no: Ildskapelseskrystall
+        pt: Cristal Criador de Fogo
+    - decoId: 15
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Fire Creation Crystal
+        fr: Fire Creation Crystal
+        it: Fire Creation Crystal
+        de: Fire Creation Crystal
+        es: Fire Creation Crystal
+        mx: Fire Creation Crystal
+        nl: Fire Creation Crystal
+        da: Fire Creation Crystal
+        sv: Fire Creation Crystal
+        fi: Fire Creation Crystal
+        no: Fire Creation Crystal
+        pt: Fire Creation Crystal
+      toyName:
+        en: Fire Creation Crystal
+        fr: Cristal de création du Feu
+        it: Cristallo creazione del Fuoco
+        de: Feuerkreationskristall
+        es: Cristal de creación de Fuego
+        mx: Cristal de creación de Fuego
+        nl: Vuur-Creatiekristal
+        da: Ildskabelseskrystal
+        sv: Eldskapelsekristall
+        fi: Tulen luomakristalli
+        no: Ildskapelseskrystall
+        pt: Cristal Criador de Fogo
+    - decoId: 17
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Fire Creation Crystal
+        fr: Fire Creation Crystal
+        it: Fire Creation Crystal
+        de: Fire Creation Crystal
+        es: Fire Creation Crystal
+        mx: Fire Creation Crystal
+        nl: Fire Creation Crystal
+        da: Fire Creation Crystal
+        sv: Fire Creation Crystal
+        fi: Fire Creation Crystal
+        no: Fire Creation Crystal
+        pt: Fire Creation Crystal
+      toyName:
+        en: Fire Creation Crystal
+        fr: Cristal de création du Feu
+        it: Cristallo creazione del Fuoco
+        de: Feuerkreationskristall
+        es: Cristal de creación de Fuego
+        mx: Cristal de creación de Fuego
+        nl: Vuur-Creatiekristal
+        da: Ildskabelseskrystal
+        sv: Eldskapelsekristall
+        fi: Tulen luomakristalli
+        no: Ildskapelseskrystall
+        pt: Cristal Criador de Fogo
+  - toyId: 686
+    toyName:
+      en: Earth Creation Crystal
+      fr: Earth Creation Crystal
+      it: Earth Creation Crystal
+      de: Earth Creation Crystal
+      es: Earth Creation Crystal
+      mx: Earth Creation Crystal
+      nl: Earth Creation Crystal
+      da: Earth Creation Crystal
+      sv: Earth Creation Crystal
+      fi: Earth Creation Crystal
+      no: Earth Creation Crystal
+      pt: Earth Creation Crystal
+    element: 1
+    variants:
+    - decoId: 12
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Earth Creation Crystal
+        fr: Earth Creation Crystal
+        it: Earth Creation Crystal
+        de: Earth Creation Crystal
+        es: Earth Creation Crystal
+        mx: Earth Creation Crystal
+        nl: Earth Creation Crystal
+        da: Earth Creation Crystal
+        sv: Earth Creation Crystal
+        fi: Earth Creation Crystal
+        no: Earth Creation Crystal
+        pt: Earth Creation Crystal
+      toyName:
+        en: Earth Creation Crystal
+        fr: Cristal de création de la Terre
+        it: Cristallo creazione della Terra
+        de: Erdkreationskristall
+        es: Cristal de creación de Tierra
+        mx: Cristal de creación de Tierra
+        nl: Aarde-Creatiekristal
+        da: Jordskabelseskrystal
+        sv: Jordskapelsekristall
+        fi: Maan luomakristalli
+        no: Jordskapelseskrystall
+        pt: Cristal Criador de Terra
+    - decoId: 19
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Earth Creation Crystal
+        fr: Earth Creation Crystal
+        it: Earth Creation Crystal
+        de: Earth Creation Crystal
+        es: Earth Creation Crystal
+        mx: Earth Creation Crystal
+        nl: Earth Creation Crystal
+        da: Earth Creation Crystal
+        sv: Earth Creation Crystal
+        fi: Earth Creation Crystal
+        no: Earth Creation Crystal
+        pt: Earth Creation Crystal
+      toyName:
+        en: Earth Creation Crystal
+        fr: Cristal de création de la Terre
+        it: Cristallo creazione della Terra
+        de: Erdkreationskristall
+        es: Cristal de creación de Tierra
+        mx: Cristal de creación de Tierra
+        nl: Aarde-Creatiekristal
+        da: Jordskabelseskrystal
+        sv: Jordskapelsekristall
+        fi: Maan luomakristalli
+        no: Jordskapelseskrystall
+        pt: Cristal Criador de Terra
+    - decoId: 29
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Earth Creation Crystal
+        fr: Earth Creation Crystal
+        it: Earth Creation Crystal
+        de: Earth Creation Crystal
+        es: Earth Creation Crystal
+        mx: Earth Creation Crystal
+        nl: Earth Creation Crystal
+        da: Earth Creation Crystal
+        sv: Earth Creation Crystal
+        fi: Earth Creation Crystal
+        no: Earth Creation Crystal
+        pt: Earth Creation Crystal
+      toyName:
+        en: Earth Creation Crystal
+        fr: Cristal de création de la Terre
+        it: Cristallo creazione della Terra
+        de: Erdkreationskristall
+        es: Cristal de creación de Tierra
+        mx: Cristal de creación de Tierra
+        nl: Aarde-Creatiekristal
+        da: Jordskabelseskrystal
+        sv: Jordskapelsekristall
+        fi: Maan luomakristalli
+        no: Jordskapelseskrystall
+        pt: Cristal Criador de Terra
+  - toyId: 687
+    toyName:
+      en: Life Creation Crystal
+      fr: Life Creation Crystal
+      it: Life Creation Crystal
+      de: Life Creation Crystal
+      es: Life Creation Crystal
+      mx: Life Creation Crystal
+      nl: Life Creation Crystal
+      da: Life Creation Crystal
+      sv: Life Creation Crystal
+      fi: Life Creation Crystal
+      no: Life Creation Crystal
+      pt: Life Creation Crystal
+    element: 5
+    variants:
+    - decoId: 16
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Legendary Life Creation Crystal
+        fr: Legendary Life Creation Crystal
+        it: Legendary Life Creation Crystal
+        de: Legendary Life Creation Crystal
+        es: Legendary Life Creation Crystal
+        mx: Legendary Life Creation Crystal
+        nl: Legendary Life Creation Crystal
+        da: Legendary Life Creation Crystal
+        sv: Legendary Life Creation Crystal
+        fi: Legendary Life Creation Crystal
+        no: Legendary Life Creation Crystal
+        pt: Legendary Life Creation Crystal
+      toyName:
+        en: Legendary Life Creation Crystal
+        fr: Cristal légendaire de création de la Vie
+        it: Cristallo creazione leggendario della Vita
+        de: Legendärer Lebenskreationskristall
+        es: Cristal de creación de Vida legendario
+        mx: Cristal de creación de Vida legendario
+        nl: Legendarisch Leven-Creatiekristal
+        da: Legendarisk livskabelseskrystal
+        sv: Legendarisk livskapelsekristall
+        fi: Legendaarinen elon luomakristalli
+        no: Legendarisk livsskapelseskrystall
+        pt: Cristal Criador Lendário de Vida
+    - decoId: 16
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Life Creation Crystal
+        fr: Life Creation Crystal
+        it: Life Creation Crystal
+        de: Life Creation Crystal
+        es: Life Creation Crystal
+        mx: Life Creation Crystal
+        nl: Life Creation Crystal
+        da: Life Creation Crystal
+        sv: Life Creation Crystal
+        fi: Life Creation Crystal
+        no: Life Creation Crystal
+        pt: Life Creation Crystal
+      toyName:
+        en: Life Creation Crystal
+        fr: Cristal de création de la Vie
+        it: Cristallo creazione della Vita
+        de: Lebenskreationskristall
+        es: Cristal de creación de Vida
+        mx: Cristal de creación de Vida
+        nl: Leven-Creatiekristal
+        da: Livskabelseskrystal
+        sv: Livskapelsekristall
+        fi: Elon luomakristalli
+        no: Livsskapelseskrystall
+        pt: Cristal Criador de Vida
+    - decoId: 26
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Life Creation Crystal
+        fr: Life Creation Crystal
+        it: Life Creation Crystal
+        de: Life Creation Crystal
+        es: Life Creation Crystal
+        mx: Life Creation Crystal
+        nl: Life Creation Crystal
+        da: Life Creation Crystal
+        sv: Life Creation Crystal
+        fi: Life Creation Crystal
+        no: Life Creation Crystal
+        pt: Life Creation Crystal
+      toyName:
+        en: Life Creation Crystal
+        fr: Cristal de création de la Vie
+        it: Cristallo creazione della Vita
+        de: Lebenskreationskristall
+        es: Cristal de creación de Vida
+        mx: Cristal de creación de Vida
+        nl: Leven-Creatiekristal
+        da: Livskabelseskrystal
+        sv: Livskapelsekristall
+        fi: Elon luomakristalli
+        no: Livsskapelseskrystall
+        pt: Cristal Criador de Vida
+    - decoId: 30
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Life Creation Crystal
+        fr: Life Creation Crystal
+        it: Life Creation Crystal
+        de: Life Creation Crystal
+        es: Life Creation Crystal
+        mx: Life Creation Crystal
+        nl: Life Creation Crystal
+        da: Life Creation Crystal
+        sv: Life Creation Crystal
+        fi: Life Creation Crystal
+        no: Life Creation Crystal
+        pt: Life Creation Crystal
+      toyName:
+        en: Life Creation Crystal
+        fr: Cristal de création de la Vie
+        it: Cristallo creazione della Vita
+        de: Lebenskreationskristall
+        es: Cristal de creación de Vida
+        mx: Cristal de creación de Vida
+        nl: Leven-Creatiekristal
+        da: Livskabelseskrystal
+        sv: Livskapelsekristall
+        fi: Elon luomakristalli
+        no: Livsskapelseskrystall
+        pt: Cristal Criador de Vida
+    - decoId: 31
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Life Creation Crystal
+        fr: Life Creation Crystal
+        it: Life Creation Crystal
+        de: Life Creation Crystal
+        es: Life Creation Crystal
+        mx: Life Creation Crystal
+        nl: Life Creation Crystal
+        da: Life Creation Crystal
+        sv: Life Creation Crystal
+        fi: Life Creation Crystal
+        no: Life Creation Crystal
+        pt: Life Creation Crystal
+      toyName:
+        en: Life Creation Crystal
+        fr: Cristal de création de la Vie
+        it: Cristallo creazione della Vita
+        de: Lebenskreationskristall
+        es: Cristal de creación de Vida
+        mx: Cristal de creación de Vida
+        nl: Leven-Creatiekristal
+        da: Livskabelseskrystal
+        sv: Livskapelsekristall
+        fi: Elon luomakristalli
+        no: Livsskapelseskrystall
+        pt: Cristal Criador de Vida
+  - toyId: 688
+    toyName:
+      en: Dark Creation Crystal
+      fr: Dark Creation Crystal
+      it: Dark Creation Crystal
+      de: Dark Creation Crystal
+      es: Dark Creation Crystal
+      mx: Dark Creation Crystal
+      nl: Dark Creation Crystal
+      da: Dark Creation Crystal
+      sv: Dark Creation Crystal
+      fi: Dark Creation Crystal
+      no: Dark Creation Crystal
+      pt: Dark Creation Crystal
+    element: 10
+    variants:
+    - decoId: 6
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Dark Creation Crystal
+        fr: Dark Creation Crystal
+        it: Dark Creation Crystal
+        de: Dark Creation Crystal
+        es: Dark Creation Crystal
+        mx: Dark Creation Crystal
+        nl: Dark Creation Crystal
+        da: Dark Creation Crystal
+        sv: Dark Creation Crystal
+        fi: Dark Creation Crystal
+        no: Dark Creation Crystal
+        pt: Dark Creation Crystal
+      toyName:
+        en: Dark Creation Crystal
+        fr: Cristal de création des Ténèbres
+        it: Cristallo creazione del Buio 
+        de: Schattenkreationskristall
+        es: Cristal de creación de Oscuridad
+        mx: Cristal de creación de Oscuridad
+        nl: Duister-Creatiekristal
+        da: Mørkeskabelseskrystal
+        sv: Mörkerskapelsekristall
+        fi: Pimeyden luomakristalli
+        no: Mørkeskapelseskrystall
+        pt: Cristal Criador de Trevas
+    - decoId: 10
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Dark Creation Crystal
+        fr: Dark Creation Crystal
+        it: Dark Creation Crystal
+        de: Dark Creation Crystal
+        es: Dark Creation Crystal
+        mx: Dark Creation Crystal
+        nl: Dark Creation Crystal
+        da: Dark Creation Crystal
+        sv: Dark Creation Crystal
+        fi: Dark Creation Crystal
+        no: Dark Creation Crystal
+        pt: Dark Creation Crystal
+      toyName:
+        en: Dark Creation Crystal
+        fr: Cristal de création des Ténèbres
+        it: Cristallo creazione del Buio 
+        de: Schattenkreationskristall
+        es: Cristal de creación de Oscuridad
+        mx: Cristal de creación de Oscuridad
+        nl: Duister-Creatiekristal
+        da: Mørkeskabelseskrystal
+        sv: Mörkerskapelsekristall
+        fi: Pimeyden luomakristalli
+        no: Mørkeskapelseskrystall
+        pt: Cristal Criador de Trevas
+    - decoId: 14
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Dark Creation Crystal
+        fr: Dark Creation Crystal
+        it: Dark Creation Crystal
+        de: Dark Creation Crystal
+        es: Dark Creation Crystal
+        mx: Dark Creation Crystal
+        nl: Dark Creation Crystal
+        da: Dark Creation Crystal
+        sv: Dark Creation Crystal
+        fi: Dark Creation Crystal
+        no: Dark Creation Crystal
+        pt: Dark Creation Crystal
+      toyName:
+        en: Dark Creation Crystal
+        fr: Cristal de création des Ténèbres
+        it: Cristallo creazione del Buio 
+        de: Schattenkreationskristall
+        es: Cristal de creación de Oscuridad
+        mx: Cristal de creación de Oscuridad
+        nl: Duister-Creatiekristal
+        da: Mørkeskabelseskrystal
+        sv: Mörkerskapelsekristall
+        fi: Pimeyden luomakristalli
+        no: Mørkeskapelseskrystall
+        pt: Cristal Criador de Trevas
+  - toyId: 689
+    toyName:
+      en: Light Creation Crystal
+      fr: Light Creation Crystal
+      it: Light Creation Crystal
+      de: Light Creation Crystal
+      es: Light Creation Crystal
+      mx: Light Creation Crystal
+      nl: Light Creation Crystal
+      da: Light Creation Crystal
+      sv: Light Creation Crystal
+      fi: Light Creation Crystal
+      no: Light Creation Crystal
+      pt: Light Creation Crystal
+    element: 9
+    variants:
+    - decoId: 3
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Light Creation Crystal
+        fr: Light Creation Crystal
+        it: Light Creation Crystal
+        de: Light Creation Crystal
+        es: Light Creation Crystal
+        mx: Light Creation Crystal
+        nl: Light Creation Crystal
+        da: Light Creation Crystal
+        sv: Light Creation Crystal
+        fi: Light Creation Crystal
+        no: Light Creation Crystal
+        pt: Light Creation Crystal
+      toyName:
+        en: Light Creation Crystal
+        fr: Cristal de création de la Lumière
+        it: Cristallo creazione della Luce
+        de: Lichtkreationskristall
+        es: Cristal de creación de Luz
+        mx: Cristal de creación de Luz
+        nl: Licht-Creatiekristal
+        da: Lysskabelseskrystal
+        sv: Ljusskapelsekristall
+        fi: Valon luomakristalli
+        no: Lysskapelseskrystall
+        pt: Cristal Criador de Luz
+    - decoId: 11
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Light Creation Crystal
+        fr: Light Creation Crystal
+        it: Light Creation Crystal
+        de: Light Creation Crystal
+        es: Light Creation Crystal
+        mx: Light Creation Crystal
+        nl: Light Creation Crystal
+        da: Light Creation Crystal
+        sv: Light Creation Crystal
+        fi: Light Creation Crystal
+        no: Light Creation Crystal
+        pt: Light Creation Crystal
+      toyName:
+        en: Light Creation Crystal
+        fr: Cristal de création de la Lumière
+        it: Cristallo creazione della Luce
+        de: Lichtkreationskristall
+        es: Cristal de creación de Luz
+        mx: Cristal de creación de Luz
+        nl: Licht-Creatiekristal
+        da: Lysskabelseskrystal
+        sv: Ljusskapelsekristall
+        fi: Valon luomakristalli
+        no: Lysskapelseskrystall
+        pt: Cristal Criador de Luz
+    - decoId: 22
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: False
+      wowPow: False
+      variantText:
+        en: Light Creation Crystal
+        fr: Light Creation Crystal
+        it: Light Creation Crystal
+        de: Light Creation Crystal
+        es: Light Creation Crystal
+        mx: Light Creation Crystal
+        nl: Light Creation Crystal
+        da: Light Creation Crystal
+        sv: Light Creation Crystal
+        fi: Light Creation Crystal
+        no: Light Creation Crystal
+        pt: Light Creation Crystal
+      toyName:
+        en: Light Creation Crystal
+        fr: Cristal de création de la Lumière
+        it: Cristallo creazione della Luce
+        de: Lichtkreationskristall
+        es: Cristal de creación de Luz
+        mx: Cristal de creación de Luz
+        nl: Licht-Creatiekristal
+        da: Lysskabelseskrystal
+        sv: Ljusskapelsekristall
+        fi: Valon luomakristalli
+        no: Lysskapelseskrystall
+        pt: Cristal Criador de Luz
+    - decoId: 22
+      yearCode: 5
+      lightcore: True
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: Legendary Light Creation Crystal
+        fr: Legendary Light Creation Crystal
+        it: Legendary Light Creation Crystal
+        de: Legendary Light Creation Crystal
+        es: Legendary Light Creation Crystal
+        mx: Legendary Light Creation Crystal
+        nl: Legendary Light Creation Crystal
+        da: Legendary Light Creation Crystal
+        sv: Legendary Light Creation Crystal
+        fi: Legendary Light Creation Crystal
+        no: Legendary Light Creation Crystal
+        pt: Legendary Light Creation Crystal
+      toyName:
+        en: Legendary Light Creation Crystal
+        fr: Cristal légendaire de création de la Lumière
+        it: Cristallo creazione leggendario della Luce
+        de: Legendärer Lichtkreationskristall
+        es: Cristal de creación de Luz legendario
+        mx: Cristal de creación de Luz legendario
+        nl: Legendarisch Licht-Creatiekristal
+        da: Legendarisk Lysskabelseskrystal
+        sv: Legendarisk ljusskapelsekristall
+        fi: Legendaarinen valon luomakristalli
+        no: Legendarisk lysskapelseskrystall
+        pt: Cristal criador Lendário de Luz
+  - toyId: 699
+    toyName:
+      en: Goldie
+      fr: Goldie
+      it: Goldie
+      de: Goldie
+      es: Goldie
+      mx: Goldie
+      nl: Goldie
+      da: Goldie
+      sv: Goldie
+      fi: Goldie
+      no: Goldie
+      pt: Goldie
+    element: 7
     variants:
   - toyId: 1000
     toyName:
@@ -9649,11 +11982,11 @@ list:
         de: Gear Head VVind-Up
         es: Gear Head VVind-Up
         mx: Gear Head VVind-Up
-        nl: Gear Head VVind-Up
-        da: Gear Head VVind-Up
+        nl: Gear Head Wind-Up
+        da: Gear Head-opladning
         sv: Gear Head Wind-Up
         fi: Gear Head VVind-Up
-        no: Gear Head Wind-Up
+        no: Gear Head VVind-Up
         pt: Gear Head VVind-Up
   - toyId: 3012
     toyName:
@@ -10347,6 +12680,37 @@ list:
       pt: Sky Slicer
     element: 3
     variants:
+    - decoId: 15
+      yearCode: 4
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: 
+        fr: 
+        it: 
+        de: 
+        es: 
+        mx: 
+        nl: 
+        da: 
+        sv: 
+        fi: 
+        no: 
+        pt: 
+      toyName:
+        en: Instant Sky Slicer
+        fr: Instant Sky Slicer
+        it: Instant Sky Slicer
+        de: Instant Sky Slicer
+        es: Instant Sky Slicer
+        mx: Instant Sky Slicer
+        nl: Instant Sky Slicer
+        da: Instant Sky Slicer
+        sv: Virtuell Sky Slicer
+        fi: Sky Slicer -pikahahmo
+        no: Virtuell Sky Slicer
+        pt: Instant Sky Slicer
   - toyId: 3234
     toyName:
       en: Gold Rusher
@@ -10504,6 +12868,37 @@ list:
         fi: Dark Sea Shadow
         no: Dark Sea Shadow
         pt: Dark Sea Shadow
+    - decoId: 15
+      yearCode: 4
+      lightcore: False
+      fullAltDeco: True
+      wowPow: False
+      variantText:
+        en: 
+        fr: 
+        it: 
+        de: 
+        es: 
+        mx: 
+        nl: 
+        da: 
+        sv: 
+        fi: 
+        no: 
+        pt: 
+      toyName:
+        en: Instant Sea Shadow
+        fr: Instant Sea Shadow
+        it: Instant Sea Shadow
+        de: Instant Sea Shadow
+        es: Instant Sea Shadow
+        mx: Instant Sea Shadow
+        nl: Instant Sea Shadow
+        da: Instant Sea Shadow
+        sv: Virtuell Sea Shadow
+        fi: Sea Shadow -pikahahmo
+        no: Virtuell Sea Shadow
+        pt: Instant Sea Shadow
   - toyId: 3238
     toyName:
       en: Splatter Splasher
@@ -12005,6 +14400,246 @@ list:
       fi: BlueFalcon_Base
       no: BlueFalcon_Base
       pt: BlueFalcon_Base
+    element: 8
+    variants:
+  - toyId: 4517
+    toyName:
+      en: Undead Card
+      fr: Undead Card
+      it: Undead Card
+      de: Undead Card
+      es: Undead Card
+      mx: Undead Card
+      nl: Undead Card
+      da: Undead Card
+      sv: Undead Card
+      fi: Undead Card
+      no: Undead Card
+      pt: Undead Card
+    element: 6
+    variants:
+  - toyId: 4519
+    toyName:
+      en: CYOS_Small_Template
+      fr: CYOS_Small_Template
+      it: CYOS_Small_Template
+      de: CYOS_Small_Template
+      es: CYOS_Small_Template
+      mx: CYOS_Small_Template
+      nl: CYOS_Small_Template
+      da: CYOS_Small_Template
+      sv: CYOS_Small_Template
+      fi: CYOS_Small_Template
+      no: CYOS_Small_Template
+      pt: CYOS_Small_Template
+    element: 8
+    variants:
+  - toyId: 4520
+    toyName:
+      en: CYOS_Medium_Template
+      fr: CYOS_Medium_Template
+      it: CYOS_Medium_Template
+      de: CYOS_Medium_Template
+      es: CYOS_Medium_Template
+      mx: CYOS_Medium_Template
+      nl: CYOS_Medium_Template
+      da: CYOS_Medium_Template
+      sv: CYOS_Medium_Template
+      fi: CYOS_Medium_Template
+      no: CYOS_Medium_Template
+      pt: CYOS_Medium_Template
+    element: 8
+    variants:
+  - toyId: 4521
+    toyName:
+      en: CYOS_Large_Template
+      fr: CYOS_Large_Template
+      it: CYOS_Large_Template
+      de: CYOS_Large_Template
+      es: CYOS_Large_Template
+      mx: CYOS_Large_Template
+      nl: CYOS_Large_Template
+      da: CYOS_Large_Template
+      sv: CYOS_Large_Template
+      fi: CYOS_Large_Template
+      no: CYOS_Large_Template
+      pt: CYOS_Large_Template
+    element: 8
+    variants:
+  - toyId: 4522
+    toyName:
+      en: MediumGeneric_Base
+      fr: MediumGeneric_Base
+      it: MediumGeneric_Base
+      de: MediumGeneric_Base
+      es: MediumGeneric_Base
+      mx: MediumGeneric_Base
+      nl: MediumGeneric_Base
+      da: MediumGeneric_Base
+      sv: MediumGeneric_Base
+      fi: MediumGeneric_Base
+      no: MediumGeneric_Base
+      pt: MediumGeneric_Base
+    element: 8
+    variants:
+  - toyId: 4523
+    toyName:
+      en: Quickshot
+      fr: Quickshot
+      it: Quickshot
+      de: Quickshot
+      es: Quickshot
+      mx: Quickshot
+      nl: Quickshot
+      da: Quickshot
+      sv: Quickshot
+      fi: Quickshot
+      no: Quickshot
+      pt: Quickshot
+    element: 8
+    variants:
+  - toyId: 4525
+    toyName:
+      en: Sorcerer
+      fr: Sorcerer
+      it: Sorcerer
+      de: Sorcerer
+      es: Sorcerer
+      mx: Sorcerer
+      nl: Sorcerer
+      da: Sorcerer
+      sv: Sorcerer
+      fi: Sorcerer
+      no: Sorcerer
+      pt: Sorcerer
+    element: 8
+    variants:
+  - toyId: 4526
+    toyName:
+      en: Brawler
+      fr: Brawler
+      it: Brawler
+      de: Brawler
+      es: Brawler
+      mx: Brawler
+      nl: Brawler
+      da: Brawler
+      sv: Brawler
+      fi: Brawler
+      no: Brawler
+      pt: Brawler
+    element: 8
+    variants:
+  - toyId: 4527
+    toyName:
+      en: Smasher
+      fr: Smasher
+      it: Smasher
+      de: Smasher
+      es: Smasher
+      mx: Smasher
+      nl: Smasher
+      da: Smasher
+      sv: Smasher
+      fi: Smasher
+      no: Smasher
+      pt: Smasher
+    element: 8
+    variants:
+  - toyId: 4528
+    toyName:
+      en: Sentinel
+      fr: Sentinel
+      it: Sentinel
+      de: Sentinel
+      es: Sentinel
+      mx: Sentinel
+      nl: Sentinel
+      da: Sentinel
+      sv: Sentinel
+      fi: Sentinel
+      no: Sentinel
+      pt: Sentinel
+    element: 8
+    variants:
+  - toyId: 4529
+    toyName:
+      en: Ninja
+      fr: Ninja
+      it: Ninja
+      de: Ninja
+      es: Ninja
+      mx: Ninja
+      nl: Ninja
+      da: Ninja
+      sv: Ninja
+      fi: Ninja
+      no: Ninja
+      pt: Ninja
+    element: 8
+    variants:
+  - toyId: 4530
+    toyName:
+      en: Swashbuckler
+      fr: Swashbuckler
+      it: Swashbuckler
+      de: Swashbuckler
+      es: Swashbuckler
+      mx: Swashbuckler
+      nl: Swashbuckler
+      da: Swashbuckler
+      sv: Swashbuckler
+      fi: Swashbuckler
+      no: Swashbuckler
+      pt: Swashbuckler
+    element: 8
+    variants:
+  - toyId: 4531
+    toyName:
+      en: Bazooker
+      fr: Bazooker
+      it: Bazooker
+      de: Bazooker
+      es: Bazooker
+      mx: Bazooker
+      nl: Bazooker
+      da: Bazooker
+      sv: Bazooker
+      fi: Bazooker
+      no: Bazooker
+      pt: Bazooker
+    element: 8
+    variants:
+  - toyId: 4533
+    toyName:
+      en: Knight
+      fr: Knight
+      it: Knight
+      de: Knight
+      es: Knight
+      mx: Knight
+      nl: Knight
+      da: Knight
+      sv: Knight
+      fi: Knight
+      no: Knight
+      pt: Knight
+    element: 8
+    variants:
+  - toyId: 4534
+    toyName:
+      en: Bowslinger
+      fr: Bowslinger
+      it: Bowslinger
+      de: Bowslinger
+      es: Bowslinger
+      mx: Bowslinger
+      nl: Bowslinger
+      da: Bowslinger
+      sv: Bowslinger
+      fi: Bowslinger
+      no: Bowslinger
+      pt: Bowslinger
     element: 8
     variants:
   - toyId: 4999

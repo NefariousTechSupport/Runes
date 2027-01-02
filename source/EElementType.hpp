@@ -16,4 +16,6 @@ enum EElementType
 	eET_Dark = 10,
 	eET_Kaos = 11,
 	eET_Count = 12,
+	eET_Sensei = 13,
+	eET_Imaginator = 14,
 };
