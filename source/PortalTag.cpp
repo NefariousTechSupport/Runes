@@ -225,8 +225,8 @@ void Runes::PortalTag::StoreMagicMoment()
 	this->_elementCollectionCounts[0] = (flags1 >> 10) & 3;
 	this->_elementCollectionCounts[1] = (flags1 >> 14) & 7;
 	this->_elementCollection = this->_elementCollectionCounts[0] + this->_elementCollectionCounts[1] + ((this->_tagData._flags2 >> 11) & 7);
-	this->_accoladeRanks[0] = (this->_tagData._flags2 >> 9) & 3;
-	this->_accoladeRanks[1] = (this->_tagData._flags2 >> 4) & 3;
+	this->_accoladeRanks[0] = (this->_tagData._flags2 >> 4) & 3;
+	this->_accoladeRanks[1] = (this->_tagData._flags2 >> 9) & 3;
 
 	memcpy(&this->_nickname, &this->_tagData._nickname, 0x20);
 }
@@ -472,8 +472,8 @@ void Runes::PortalTag::FillOutputFromStoredData()
 	// Upgrades
 	this->_tagData._flags1_low = (this->_tagData._flags1_low & ~0x3FF) | (this->_upgrades & 0x3FF);
 	this->_tagData._flags2 = (this->_tagData._flags2 & ~0x063F)
-	                       | (std::max<uint16_t>(this->_accoladeRanks[0], 0x3u) << 4)
-	                       | (std::max<uint16_t>(this->_accoladeRanks[1], 0x3u) << 9)
+	                       | (std::min<uint16_t>(this->_accoladeRanks[0], 0x3u) << 4)
+	                       | (std::min<uint16_t>(this->_accoladeRanks[1], 0x3u) << 9)
 	                       | ((this->_upgrades >> 10) & 0xF);
 
 	this->FillQuestsGiants();
