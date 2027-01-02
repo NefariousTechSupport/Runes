@@ -707,6 +707,8 @@ void FigureTabWidget::updateFields()
 		}
 		this->_wdGiantsElementalQuest1->setVisible(true);
 		this->_wdGiantsElementalQuest2->setVisible(true);
+		this->_cmbGiantsQuestRank->setCurrentIndex(this->_tag->_accoladeRanks[0]);
+		this->_cmbSwapForceQuestRank->setCurrentIndex(this->_tag->_accoladeRanks[1]);
 	}
 	else
 	{
@@ -825,6 +827,16 @@ void FigureTabWidget::initGiantsQuests()
 	defineSpinQuest(_giantsQuests, _spinGiantsElementalist, 5, 7500);
 	defineSpinQuest(_giantsQuests, _spinGiantsIndividualQuest, 8, 0xFFFF);
 
+	this->_cmbGiantsQuestRank = new QComboBox();
+	this->_cmbGiantsQuestRank->addItem("None");
+	this->_cmbGiantsQuestRank->addItem("Bronze");
+	this->_cmbGiantsQuestRank->addItem("Silver");
+	this->_cmbGiantsQuestRank->addItem("Gold");
+	connect(this->_cmbGiantsQuestRank, &QComboBox::currentIndexChanged, [this](int newIndex)
+	{
+		this->_tag->_accoladeRanks[0] = newIndex;
+	});
+
 	_subGiantsQuests->addRow(tr("Monster Masher"), this->_spinGiantsMonsterMasher);
 	_subGiantsQuests->addRow(tr("Battle Champ"), this->_spinGiantsBattleChamp);
 	_subGiantsQuests->addRow(tr("Chow Hound"), this->_spinGiantsChowHound);
@@ -834,6 +846,8 @@ void FigureTabWidget::initGiantsQuests()
 	_subGiantsQuests->addRow(tr("Elemental Quest 1"), this->_sgInvalidElement1);
 	_subGiantsQuests->addRow(tr("Elemental Quest 2"), this->_sgInvalidElement2);
 	_subGiantsQuests->addRow(tr("Individual Quest"), this->_spinGiantsIndividualQuest);
+
+	_subGiantsQuests->addRow(tr("Rank"), this->_cmbGiantsQuestRank);
 }
 
 
@@ -851,6 +865,16 @@ void FigureTabWidget::initSwapForceQuests()
 	defineSpinQuest(_swapforceQuests, _spinSwapForceElementalist, 5, 7500);
 	defineSpinQuest(_swapforceQuests, _spinSwapForceIndividual, 8, 0xFFFF);
 
+	this->_cmbSwapForceQuestRank = new QComboBox();
+	this->_cmbSwapForceQuestRank->addItem("None");
+	this->_cmbSwapForceQuestRank->addItem("Bronze");
+	this->_cmbSwapForceQuestRank->addItem("Silver");
+	this->_cmbSwapForceQuestRank->addItem("Gold");
+	connect(this->_cmbSwapForceQuestRank, &QComboBox::currentIndexChanged, [this](int newIndex)
+	{
+		this->_tag->_accoladeRanks[1] = newIndex;
+	});
+
 	_subSwapForceQuests->addRow(tr("Badguy Basher"), this->_spinSwapForceBadguyBasher);
 	_subSwapForceQuests->addRow(tr("Fruit Frontiersman"), this->_spinSwapForceFruitFrontiersman);
 	_subSwapForceQuests->addRow(tr("Flawless Challenger"), this->_chkSwapForceFlawlessChallenger);
@@ -860,6 +884,8 @@ void FigureTabWidget::initSwapForceQuests()
 	_subSwapForceQuests->addRow(tr("Elemental Quest 1"), this->_ssfInvalidElement1);
 	_subSwapForceQuests->addRow(tr("Elemental Quest 2"), this->_ssfInvalidElement2);
 	_subSwapForceQuests->addRow(tr("Individual Quest"), this->_spinSwapForceIndividual);
+
+	_subSwapForceQuests->addRow(tr("Rank"), this->_cmbSwapForceQuestRank);
 }
 
 

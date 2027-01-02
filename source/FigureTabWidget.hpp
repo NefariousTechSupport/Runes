@@ -67,6 +67,7 @@ private:
 	QWidget* _wdGiantsElementalQuest1;
 	QWidget* _wdGiantsElementalQuest2;
 	QSpinBox* _spinGiantsIndividualQuest;
+	QComboBox* _cmbGiantsQuestRank;
 
 	QFormLayout* _subSwapForceQuests;
 	QSpinBox* _spinSwapForceBadguyBasher;
@@ -78,6 +79,7 @@ private:
 	QWidget* _wdSwapForceElementalQuest1;
 	QWidget* _wdSwapForceElementalQuest2;
 	QSpinBox* _spinSwapForceIndividual;
+	QComboBox* _cmbSwapForceQuestRank;
 
 	QFormLayout* _subUpgrades;
 	QCheckBox*   _chkUG_B1;
